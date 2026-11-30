@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy policy — XVcache</title>
+  <meta name="description" content="Updated on 30 November 2026. Written from the way the xvcache-mcp software and the XVcache hosted server work. It will be reviewed whenever data flows change. This translation is for information only;">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://xvcache.com/privacy/">
+  <link rel="alternate" hreflang="en" href="https://xvcache.com/privacy/"><link rel="alternate" hreflang="fr" href="https://xvcache.com/fr/confidentialite/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="XVcache">
+  <meta property="og:title" content="Privacy policy — XVcache">
+  <meta property="og:description" content="Updated on 30 November 2026. Written from the way the xvcache-mcp software and the XVcache hosted server work. It will be reviewed whenever data flows change. This translation is for information only;">
+  <meta property="og:url" content="https://xvcache.com/privacy/">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:image" content="https://xvcache.com/assets/brand/banniere-A-actuelle-v2-1280x640.png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta property="og:image:alt" content="XVcache: the planned XVcache Coffre horodaté subscription relies on qualified electronic timestamps under the eIDAS Regulation (Art. 41 and 42), issued by a qualified trust service provider listed on the French trusted list. XVcache is not a qualified trust service provider and does not issue the timestamp. Local version: a free public timestamping service, not qualified. V/X checks and PDF report.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://xvcache.com/assets/brand/banniere-A-actuelle-v2-1280x640.png">
+  <meta name="twitter:image:alt" content="XVcache: the planned XVcache Coffre horodaté subscription relies on qualified electronic timestamps under the eIDAS Regulation (Art. 41 and 42), issued by a qualified trust service provider listed on the French trusted list. XVcache is not a qualified trust service provider and does not issue the timestamp. Local version: a free public timestamping service, not qualified. V/X checks and PDF report.">
+  <meta name="theme-color" content="#F6F4EF">
+  <link rel="preload" href="/assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/source-serif-pro-600.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/brand/palette.css">
+  <link rel="stylesheet" href="/assets/styles.css">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
+  <link rel="alternate" type="application/json" href="/plans.json" title="plans.json">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><div class="bar">
+  <a class="brand" href="/"><img src="/assets/brand/logo-horizontal-light.svg" width="131" height="44" alt="XVcache logo"></a>
+  <nav class="mainnav" aria-label="Main"></nav>
+  <details class="lang"><summary aria-label="Language: English">EN ▾</summary><ul><li><a href="/" hreflang="en" lang="en" aria-current="page">English</a></li><li><a href="/fr/" hreflang="fr" lang="fr">Français</a></li></ul></details>
+</div></div></header>
+<main id="main"><div class="wrap legaldoc">
+  <p class="small langswitch"><a href="/fr/confidentialite/" hreflang="fr" lang="fr">Version française</a></p>
+<h1>Privacy policy — XVcache</h1>
+<p><em>Updated on 30 November 2026. Written from the way the <code>xvcache-mcp</code> software and the XVcache hosted server work. It will be reviewed whenever data flows change. This translation is for information only; the French version prevails.</em></p>
+<blockquote>
+<p><strong>Status of the service as of 30 November 2026.</strong> The free trial and the XVcache Coffre horodaté subscription <strong>are not open yet</strong>. The processing operations marked "when open" below will only start on that date. The Cabinet plan is planned and not on sale yet.</p>
+</blockquote>
+<h2>1. Data controller</h2>
+<p><strong>RENO'LINE</strong>, single-member SARL with a share capital of €10,500, registered office at 6 rue du Commerce, 68420 Herrlisheim-près-Colmar, France, RCS Colmar 832 059 513, represented by its manager.
+Contact for any question about your data: <strong>contact@xvcache.com</strong>.
+No data protection officer has been appointed, as this is not mandatory for this activity (Art. 37 GDPR).</p>
+<h2>2. The content of your documents stays with you</h2>
+<p>The XVcache software runs on your computer. It computes the SHA-256 fingerprint of each file locally. <strong>Document content is never sent, either to RENO'LINE or to any third party.</strong></p>
+<ul>
+<li><strong>Local version (free).</strong> Only a Merkle root (32 bytes) is sent, directly from your computer, to a non-qualified public timestamping service (the default one or the one you choose) and to public calendar servers for anchoring in the Bitcoin blockchain. These services see your IP address. The local log (fingerprints, tool, path, search queries, MCP client name, date) stays on your computer. <strong>RENO'LINE receives no data from the local version.</strong></li>
+<li><strong>Hosted server (trial or subscription, when open).</strong> The server receives the SHA-256 fingerprint and an optional label (up to 120 characters). The infrastructure processes your IP address. <strong>So it is not "only the fingerprint".</strong> The daily Merkle root, shared by all customers, is sent to the qualified trust service provider and to the public anchoring calendar servers.</li>
+</ul>
+<p><strong>Label.</strong> This is the only free-text field sent to the server. Do not put in it any client name, health data, confidential information or personal data. It appears in the proof and on the PDF report.</p>
+<h2>3. Data processed, purposes, legal bases and retention periods</h2>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Processing</th>
+<th>Data</th>
+<th>Purpose</th>
+<th>Legal basis (Art. 6 GDPR)</th>
+<th>Retention period</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Visiting the site</strong></td>
+<td>No collection by RENO'LINE: no cookie, no audience measurement. The site's hosting provider keeps technical logs (IP address, page requested, date).</td>
+<td>Providing the site and keeping it secure</td>
+<td>Legitimate interest (6(1)(f))</td>
+<td>According to the site hosting provider's policy; RENO'LINE does not use these logs</td>
+</tr>
+<tr>
+<td><strong>White paper</strong></td>
+<td>None: the PDF is freely available and its download is not linked to anyone.</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>Account and free trial</strong> (when the trial opens)</td>
+<td>Work email, company name, phone number (optional), language, answer given to the AI assistant and its date, choice regarding marketing, hash of the API key, trial status and dates, usage, technical identifiers at the payment provider (trial customer and subscription, <strong>no payment method</strong>)</td>
+<td>Providing the trial; enforcing the one-trial-per-organisation rule; preventing abuse</td>
+<td>Pre-contractual steps and contract (6(1)(b)); legitimate interest in preventing abuse (6(1)(f))</td>
+<td><strong>6 months after the trial ends</strong>. If you subscribe: see "Subscription".</td>
+</tr>
+<tr>
+<td><strong>Proof of acceptance of the terms</strong> (trial and subscription)</td>
+<td>Company name, email, professional declaration, date, time and version of the terms accepted</td>
+<td>Keeping a record of the acceptance of the Terms of Use and Terms of Sale and of the professional declaration</td>
+<td>Legitimate interest (6(1)(f)): being able to establish that the contract exists</td>
+<td>Trial: <strong>5 years after acceptance</strong>. Subscription: term of the subscription + 5 years.</td>
+</tr>
+<tr>
+<td><strong>Subscription</strong> (when sales open)</td>
+<td>Company name, SIREN or VAT number, billing address, email; hash of the API key; status; usage; technical identifiers at the payment provider</td>
+<td>Performing the contract, managing the subscription, preventing fraud</td>
+<td>Contract (6(1)(b)); legitimate interest (6(1)(f))</td>
+<td>Term of the subscription + 5 years (limitation period, Art. L110-4 of the French Commercial Code)</td>
+</tr>
+<tr>
+<td><strong>Invoicing and payment</strong> (when sales open)</td>
+<td>Invoices and accounting records. Card data is collected by the payment provider, <strong>never by RENO'LINE</strong>.</td>
+<td>Collecting payments, invoicing, bookkeeping</td>
+<td>Contract (6(1)(b)); legal obligation (6(1)(c))</td>
+<td><strong>10 years</strong> (Art. L123-22 of the French Commercial Code)</td>
+</tr>
+<tr>
+<td><strong>Fingerprint timestamping</strong> (hosted proofs, including pending ones)</td>
+<td>SHA-256 fingerprints, optional label, proof identifier, Merkle path, timestamp token, anchor, link to the trial or subscription. <strong>Never the content of documents.</strong></td>
+<td>Providing and re-verifying proofs</td>
+<td>Contract (6(1)(b))</td>
+<td>During the trial or subscription, then <strong>1 year</strong> after it ends for verification (Terms of Sale, Art. B11)</td>
+</tr>
+<tr>
+<td><strong>Temporary PDF reports</strong></td>
+<td>PDF report (fingerprint, label, date, verdict)</td>
+<td>Download</td>
+<td>Contract (6(1)(b))</td>
+<td>24 hours</td>
+</tr>
+<tr>
+<td><strong>B2B marketing</strong> (when the trial opens)</td>
+<td>Work email, company name, phone number if given, history of exchanges</td>
+<td>Following up on the trial and presenting our offers, by email or phone</td>
+<td>Legitimate interest (6(1)(f)); Art. L34-5 of the French Post and Electronic Communications Code</td>
+<td><strong>3 years after your last contact</strong> with us (reply, request, new trial), unless you object</td>
+</tr>
+<tr>
+<td><strong>Objection list</strong></td>
+<td>Hash of the email address</td>
+<td>Honouring your objection to marketing</td>
+<td>Legal obligation (6(1)(c))</td>
+<td>As long as needed to honour your choice</td>
+</tr>
+<tr>
+<td><strong>Hosted server technical logs</strong></td>
+<td>IP address, date and time of requests, technical events</td>
+<td>Security, diagnostics</td>
+<td>Legitimate interest (6(1)(f))</td>
+<td><strong>6 months</strong> at most</td>
+</tr>
+<tr>
+<td><strong>Contact, complaints and exercise of rights</strong></td>
+<td>Email, exchanges</td>
+<td>Answering you; keeping a record of requests</td>
+<td>Legitimate interest (6(1)(f)); legal obligation for requests to exercise rights (6(1)(c))</td>
+<td>3 years after the last exchange</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>We do not sell or rent any data.</strong></p>
+<p><strong>Marketing and objection.</strong> Once the trial is open, we may contact you by email or phone, during and after the trial, to follow up and to present XVcache offers related to your professional activity. You can object <strong>at any time, free of charge and without giving a reason</strong> (Art. 21 GDPR): through the unsubscribe link in every marketing email, by writing to contact@xvcache.com, or by ticking the box provided before your key is shown. If you object, we only keep a hash of your email address in an objection list, to honour that choice.</p>
+<h2>4. Recipients and processors</h2>
+<p>Your data is processed by RENO'LINE (its manager and the people he authorises) and, as far as they are concerned, by the following categories of providers. Processors act on RENO'LINE's instructions under a data processing agreement (Art. 28 GDPR).</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Provider category</th>
+<th>Role</th>
+<th>Location</th>
+<th>Status and safeguards</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Host of the XVcache hosted server</td>
+<td>Virtual server that receives fingerprints and labels</td>
+<td>European Union (Germany)</td>
+<td>Processor</td>
+</tr>
+<tr>
+<td>Network, security and email-sending provider</td>
+<td>DNS and encrypted tunnel for the hosted server; sending service emails (key display link) and, where applicable, marketing emails. This provider terminates TLS encryption: it sees data in transit.</td>
+<td>United States</td>
+<td>Processor; transfer safeguards (section 5)</td>
+</tr>
+<tr>
+<td>Host of the contact mailbox</td>
+<td>Receiving emails sent to contact@xvcache.com, including requests to exercise rights and objections</td>
+<td>France</td>
+<td>Processor</td>
+</tr>
+<tr>
+<td>Host of the static site</td>
+<td>Serving the pages of xvcache.com</td>
+<td>United States</td>
+<td>Processor; transfer safeguards (section 5)</td>
+</tr>
+<tr>
+<td>Payment provider (when sales open)</td>
+<td>Payment page, charges, issuing invoices; technical handling of trials (trial customer and subscription, no payment method)</td>
+<td>European Union, with possible transfers to the United States</td>
+<td>Processor for subscription management; separate controller for its own obligations (fraud prevention, financial obligations); transfer safeguards (section 5)</td>
+</tr>
+<tr>
+<td>Accounting software</td>
+<td>Recording invoices</td>
+<td>France</td>
+<td>Processor</td>
+</tr>
+<tr>
+<td>Qualified trust service provider listed on the French trusted list</td>
+<td>Qualified timestamping of the daily root. Receives the Merkle root and the server's IP address; <strong>receives no individual fingerprint, no label and no customer identity.</strong> Its identity appears in each token.</td>
+<td>France</td>
+<td>RENO'LINE's provider; receives no customer personal data</td>
+</tr>
+<tr>
+<td>Public calendar servers for anchoring in the Bitcoin blockchain</td>
+<td>Receive a Merkle root</td>
+<td>Possibly outside the EU</td>
+<td>A Merkle root is in principle not personal data</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The up-to-date list of processors (name, location and safeguards) is provided on simple request to contact@xvcache.com.</strong></p>
+<p>Your data may also be disclosed to administrative or judicial authorities that request it under the conditions laid down by law.</p>
+<h2>5. Transfers outside the European Union</h2>
+<p>Some providers are established in the United States (network, security and email-sending provider; site host; in part, the payment provider). These transfers rely on:</p>
+<ul>
+<li>the provider's participation in the EU–US Data Privacy Framework (European Commission adequacy decision of 10 July 2023, Art. 45 GDPR);</li>
+<li>failing that, the standard contractual clauses adopted by the European Commission (Implementing Decision (EU) 2021/914, Art. 46 GDPR), included in their data processing agreements.</li>
+</ul>
+<p>You can obtain a copy of these safeguards by writing to contact@xvcache.com.</p>
+<h2>6. Cookies and audience measurement</h2>
+<p>The xvcache.com site <strong>sets no cookies</strong> and uses <strong>no audience measurement tool</strong> or advertising tracker. Fonts and images are served by the site itself. No consent banner is therefore needed (Art. 82 of the French Data Protection Act). If this changes, this page will be updated before anything is set, and your consent will be asked for where the law requires it.</p>
+<h2>7. Security</h2>
+<ul>
+<li>Exchanges with the site and the hosted server are encrypted (HTTPS).</li>
+<li>API keys are stored as hashes, never in clear text.</li>
+<li>Server secrets are never written into proofs or logs.</li>
+<li>The hosted server exposes no public port: it can only be reached through an encrypted tunnel.</li>
+<li>Access to data is restricted to people authorised by RENO'LINE.</li>
+<li>If there is doubt about a declaration made for a trial, RENO'LINE may consult public information about the company concerned (official registers, the company's website), solely to check that it is a professional and that the organisation has not already had a trial (Art. 14 GDPR).</li>
+</ul>
+<p>In the event of a personal data breach that poses a risk to your rights, RENO'LINE notifies the CNIL and, if the risk is high, informs you, under Articles 33 and 34 GDPR.</p>
+<h2>8. Your rights</h2>
+<p>You have the following rights:</p>
+<ul>
+<li>access, rectification and erasure;</li>
+<li>restriction of processing and portability;</li>
+<li>objection to processing based on legitimate interest, and <strong>objection to marketing at any time, without giving a reason</strong>;</li>
+<li>instructions on what happens to your data after your death (Art. 85 of the French Data Protection Act).</li>
+</ul>
+<p>To exercise them, write to <strong>contact@xvcache.com</strong>. We answer within one month, which may be extended by two months for a complex request; we will tell you if so (Art. 12 GDPR). We may ask you to confirm your identity if there is reasonable doubt. For a request about hosted proofs, give your trial or subscription identifier, or your proof identifiers: a fingerprint alone does not identify a person.</p>
+<p>You can lodge a complaint with the <strong>CNIL</strong> (3 place de Fontenoy, TSA 80715, 75334 Paris Cedex 07, France; https://www.cnil.fr/fr/plaintes) or with the data protection authority of your country of residence or work in the European Union.</p>
+<h2>9. Automated decision-making</h2>
+<p>The V/X verdict is a technical calculation on fingerprints. It is not a decision producing legal effects concerning you within the meaning of Article 22 GDPR. The free trial is created automatically, with no selection or profiling; a refusal or a suspension for an inaccurate declaration or for abuse (Terms of Sale, Article B5 bis, point 8) is decided by a person.</p>
+<h2>10. Changes</h2>
+<p>This policy may change, in particular when the trial and sales open. Any substantial change is announced on this page and, for customers, by email. The update date appears at the top of the page.</p>
+<hr>
+<p><em>Sources (consulted on 30/11/2026): Regulation (EU) 2016/679 (GDPR), Art. 6, 12 to 14, 21, 22, 28, 33, 34, 37, 45 and 46; French Data Protection Act No 78-17 of 6 January 1978, Art. 82 and 85; French Post and Electronic Communications Code, Art. L34-5; French Commercial Code, Art. L110-4 and L123-22; Commission Implementing Decision (EU) 2023/1795 of 10 July 2023 (EU–US framework); Commission Implementing Decision (EU) 2021/914 of 4 June 2021 (standard contractual clauses).</em></p>
+  <p><a href="/">XVcache</a></p>
+</div></main>
+<footer><div class="wrap">
+  <img class="flogo" src="/assets/brand/logo-horizontal-dark.svg" width="119" height="40" alt="XVcache">
+  <p>I cached it. I dated it.</p>
+  
+  <p>XVcache: trademark application filed with INPI, France (no. 5323492, status: filed). Software under the Apache License 2.0.</p>
+  
+  <p>Legal sources: <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02014R0910-20241018">eIDAS (EUR-Lex)</a> · <a href="https://eur-lex.europa.eu/eli/reg/2024/1183/oj">Reg. (EU) 2024/1183</a> · <a href="https://eidas.ec.europa.eu/efda/trust-services/browse/eidas/tls">Trusted List Browser (European Commission)</a> · <a href="https://cyber.gouv.fr/reglementation/reglementation-identite-confiance-numerique/securite-echanges-voie-electronique/reglement-eidas/services-de-confiance/">ANSSI</a> · <a href="https://www.inpi.fr/realiser-demarches/propriete-intellectuelle/deposer-une-e-soleau-ou-un-entiercement">INPI e-Soleau</a> · <a href="https://www.rfc-editor.org/rfc/rfc3161">RFC 3161</a></p>
+  <p>The issuing service&#x27;s status is checked, at the time of issuance, on the French trusted list, available on the European Commission&#x27;s portal.</p>
+  <p><a href="/legal/">Legal notice</a> · <a href="/terms/">Terms</a> · <a href="/privacy/">Privacy</a></p><p>Page updated 30 November 2026.</p>
+</div></footer>
+</body>
+</html>

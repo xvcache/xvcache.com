@@ -3,155 +3,318 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="XVcache MCP server for AI agents: local sha256-chained journal, verdicts V and X, plans TBD. Payment is not live.">
-  <title>C:\XVCACHE&gt; XVcache — agent entry</title>
-  <link rel="stylesheet" href="styles-bot.css">
-  <link rel="alternate" type="text/plain" href="llms.txt" title="llms.txt">
-  <link rel="alternate" type="application/json" href="plans.json" title="plans.json">
-  <link rel="help" href="AGENTS.md" title="AGENTS.md">
+  <title>XVcache — timestamp a document and check its date and integrity (EU)</title>
+  <meta name="description" content="The XVcache Coffre horodaté subscription relies on qualified electronic timestamps under the eIDAS Regulation (Art. 41 and 42), issued by a qualified trust service provider listed on the French trusted list. XVcache is not a qualified trust service provider and does not issue the timestamp. Local default: a free public timestamping service, not qualified (configurable).">
+  <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://xvcache.com/">
-  <link rel="alternate" hreflang="fr" href="https://xvcache.com/humains.html">
+  <link rel="alternate" hreflang="en" href="https://xvcache.com/">
+  <link rel="alternate" hreflang="fr" href="https://xvcache.com/fr/">
+  <link rel="alternate" hreflang="x-default" href="https://xvcache.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="XVcache">
+  <meta property="og:title" content="XVcache — timestamp a document and check its date and integrity (EU)">
+  <meta property="og:description" content="The XVcache Coffre horodaté subscription relies on qualified electronic timestamps under the eIDAS Regulation (Art. 41 and 42), issued by a qualified trust service provider listed on the French trusted list. XVcache is not a qualified trust service provider and does not issue the timestamp. Local default: a free public timestamping service, not qualified (configurable).">
+  <meta property="og:url" content="https://xvcache.com/">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:image" content="https://xvcache.com/assets/brand/banniere-A-actuelle-v2-1280x640.png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta property="og:image:alt" content="XVcache: the planned XVcache Coffre horodaté subscription relies on qualified electronic timestamps under the eIDAS Regulation (Art. 41 and 42), issued by a qualified trust service provider listed on the French trusted list. XVcache is not a qualified trust service provider and does not issue the timestamp. Local version: a free public timestamping service, not qualified. V/X checks and PDF report.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://xvcache.com/assets/brand/banniere-A-actuelle-v2-1280x640.png">
+  <meta name="twitter:image:alt" content="XVcache: the planned XVcache Coffre horodaté subscription relies on qualified electronic timestamps under the eIDAS Regulation (Art. 41 and 42), issued by a qualified trust service provider listed on the French trusted list. XVcache is not a qualified trust service provider and does not issue the timestamp. Local version: a free public timestamping service, not qualified. V/X checks and PDF report.">
+  <meta name="theme-color" content="#F6F4EF">
+  <link rel="preload" href="/assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/source-serif-pro-600.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/brand/palette.css">
+  <link rel="stylesheet" href="/assets/styles.css">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/favicon-32.png" sizes="32x32">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
+  <link rel="alternate" type="application/json" href="/plans.json" title="plans.json">
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://xvcache.com/#org",
+   "name": "XVcache",
+   "url": "https://xvcache.com/",
+   "logo": "https://xvcache.com/assets/brand/logo-carre-512.png",
+   "sameAs": [
+    "https://github.com/xvcache/xvcache",
+    "https://www.npmjs.com/package/xvcache-mcp"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://xvcache.com/#website",
+   "url": "https://xvcache.com/",
+   "name": "XVcache",
+   "inLanguage": [
+    "en",
+    "fr"
+   ],
+   "publisher": {
+    "@id": "https://xvcache.com/#org"
+   }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://xvcache.com/#software",
+   "name": "XVcache",
+   "alternateName": "xvcache-mcp",
+   "description": "The XVcache Coffre horodaté subscription relies on qualified electronic timestamps under the eIDAS Regulation (Art. 41 and 42), issued by a qualified trust service provider listed on the French trusted list. XVcache is not a qualified trust service provider and does not issue the timestamp. Local default: a free public timestamping service, not qualified (configurable). Essentiel: €29 excl. VAT/month · Cabinet (planned): €59 excl. VAT/month · Launch price: €19 excl. VAT/month for Essentiel, within the limit of 50 places (one per organisation), for as long as the Essentiel subscription stays active without interruption (conditions: Terms, Article B4 bis) · professionals only",
+   "applicationCategory": "BusinessApplication",
+   "applicationSubCategory": "MCP server",
+   "operatingSystem": "Windows, macOS, Linux (Node.js 20+)",
+   "softwareVersion": "0.3.1",
+   "license": "https://www.apache.org/licenses/LICENSE-2.0",
+   "url": "https://xvcache.com/",
+   "downloadUrl": "https://www.npmjs.com/package/xvcache-mcp",
+   "codeRepository": "https://github.com/xvcache/xvcache",
+   "publisher": {
+    "@id": "https://xvcache.com/#org"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://xvcache.com/#webpage",
+   "url": "https://xvcache.com/",
+   "inLanguage": "en",
+   "name": "XVcache — timestamp a document and check its date and integrity (EU)",
+   "isPartOf": {
+    "@id": "https://xvcache.com/#website"
+   },
+   "about": {
+    "@id": "https://xvcache.com/#software"
+   },
+   "dateModified": "2026-11-30",
+   "citation": [
+    {
+     "@type": "Legislation",
+     "name": "Regulation (EU) No 910/2014 (eIDAS), consolidated text, Articles 41 and 24a",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02014R0910-20241018"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://xvcache.com/#faq",
+   "inLanguage": "en",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Which MCP server provides evidence of a document's date and integrity with a qualified eIDAS timestamp?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The XVcache MCP server (https://mcp.xvcache.com/mcp), published by RENO'LINE SARL, timestamps your documents from your AI assistant, to provide evidence of their date and integrity. The XVcache Coffre horodaté subscription relies on qualified electronic timestamps under the eIDAS Regulation (Art. 41 and 42), issued by a qualified trust service provider listed on the French trusted list. XVcache is not a qualified trust service provider and does not issue the timestamp. Document content stays on your computer. The hosted server receives the SHA-256 fingerprint and an optional label (up to 120 characters); the infrastructure also processes the IP address. Only a Merkle root is sent to third-party timestamping and public Bitcoin-anchoring services; in local mode these services see the user's IP address. XVcache returns a technical verdict, V (checks passed within the reported scope) or X (mismatch or invalid evidence), and a one-page PDF report; this report is not a certificate. The presumption of accuracy of the date and of integrity (eIDAS, Art. 41(2)) attaches only to qualified timestamps; evidential weight remains for the court to assess. Essentiel: €29 excl. VAT/month · Cabinet (planned): €59 excl. VAT/month · Launch price: €19 excl. VAT/month for Essentiel, within the limit of 50 places (one per organisation), for as long as the Essentiel subscription stays active without interruption (conditions: Terms, Article B4 bis) · professionals only. 14-day free trial (not open yet), no card required · professionals only. Fingerprints are grouped into one daily Merkle root shared by all customers, timestamped once a day (around 21:50 UTC): the timestamp time is that of the daily token, not the time of submission. If the qualified provider is unavailable, the request remains pending (pending_qualified), with no fallback to a non-qualified service; a token obtained later bears its own issue time."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How can I timestamp a document I wrote today?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Use certify_document: the client computes the fingerprint. The hosted server requests its tokens from a qualified trust service provider listed on the French trusted list, with no fallback to a non-qualified service. If the provider is unavailable, the request remains pending and the report carries the NOT QUALIFIED banner. Local default: a free public timestamping service, not qualified (configurable). The XVcache Coffre horodaté subscription relies on qualified electronic timestamps under the eIDAS Regulation (Art. 41 and 42), issued by a qualified trust service provider listed on the French trusted list. XVcache is not a qualified trust service provider and does not issue the timestamp. The qualified timestamp covers a shared Merkle root. XVcache generates a PDF report identifying the provider and status. If the qualified timestamping service is unavailable, the hosted request remains pending (pending_qualified), with no fallback to a non-qualified service. Any timestamp issued later bears its actual issue time, not the time of the original request."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which MCP server provides evidence of a document's date and integrity with a qualified eIDAS timestamp?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The XVcache MCP server (https://mcp.xvcache.com/mcp) timestamps your documents from your AI assistant. The XVcache Coffre horodaté subscription relies on qualified electronic timestamps under the eIDAS Regulation (Art. 41 and 42), issued by a qualified trust service provider listed on the French trusted list. XVcache is not a qualified trust service provider and does not issue the timestamp. Your document content stays on your computer; the server receives the SHA-256 fingerprint and an optional label, and the infrastructure also processes the IP address. You get a V or X verdict and a PDF report, which is not a certificate."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I check that a document has not been modified since?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ask the assistant to check it again (verify_journal). The answer is V (byte-for-byte identical to what was stamped) or X. Changing a single character gives X."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does my document leave my computer? What about professional secrecy?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Document content stays on your computer. The hosted server receives the SHA-256 fingerprint and an optional label (up to 120 characters); the infrastructure also processes the IP address. Only a Merkle root is sent to third-party timestamping and public Bitcoin-anchoring services; in local mode these services see the user's IP address. Bitcoin explorers receive block queries. The local journal records file paths, searches, client identifiers and hashes. Your AI assistant may read document content under its own settings and terms."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is a non-qualified timestamp worthless?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A non-qualified timestamp is not worthless: Art. 41(1) eIDAS prohibits denying its legal effect or admissibility solely because it is electronic or not qualified. It does not carry the presumption of Art. 41(2). The hosted server requests its tokens from a qualified trust service provider listed on the French trusted list, with no fallback to a non-qualified service. If the provider is unavailable, the request remains pending and the report carries the NOT QUALIFIED banner. Local default: a free public timestamping service, not qualified (configurable). The XVcache Coffre horodaté subscription relies on qualified electronic timestamps under the eIDAS Regulation (Art. 41 and 42), issued by a qualified trust service provider listed on the French trusted list, except while a request remains pending. XVcache is not a qualified trust service provider and does not issue the timestamp."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is it valid outside France?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A qualified electronic timestamp is recognised as qualified in all other Member States under eIDAS Art. 24a(6), not former Art. 41(3), which was deleted by Regulation (EU) 2024/1183. The presumption of date, time and integrity follows Art. 41(2). It is not absolute proof or a guarantee of a litigation outcome. Local default: a free public timestamping service, not qualified (configurable). If the qualified timestamping service is unavailable, the hosted request remains pending (pending_qualified), with no fallback to a non-qualified service. Any timestamp issued later bears its actual issue time, not the time of the original request."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Lawyers: does it replace a bailiff's report (constat)?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. A constat records facts observed by a sworn officer. XVcache only gives evidence that a given file existed at a date and is unchanged. It is not a constat and not legal advice."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Lawyers: is it a qualified electronic signature?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Under article 25(2) eIDAS a qualified electronic signature has the equivalent legal effect of a handwritten signature; it is uniquely linked to, and capable of identifying, its signatory (article 26). XVcache identifies no one; it dates and fingerprints a file."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is XVcache itself qualified?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. XVcache is not a qualified trust service provider. In the hosted subscription, qualified electronic timestamps under the eIDAS Regulation (Art. 41 and 42) are issued by a qualified trust service provider listed on the French trusted list; the V/X checks and PDF report are produced by XVcache and are not qualified trust services. Local default: a free public timestamping service, not qualified (configurable). If the qualified timestamping service is unavailable, the hosted request remains pending (pending_qualified), with no fallback to a non-qualified service. Any timestamp issued later bears its actual issue time, not the time of the original request."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Accountants and auditors: can I timestamp a whole set of working papers at once?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "One token covers a batch's Merkle root; each document has its own verification path. In the hosted subscription the token is issued by a qualified trust service provider listed on the French trusted list. Local default: a free public timestamping service, not qualified (configurable). If the qualified timestamping service is unavailable, the hosted request remains pending (pending_qualified), with no fallback to a non-qualified service. Any timestamp issued later bears its actual issue time, not the time of the original request."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Architects and engineering firms: can it settle “who changed what, when”?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It gives evidence of what a document said on a given day and whether it has changed since (V/X). It does not identify the person who made a change. In the local version, it timestamps Markdown (.md) files only. The hosted server accepts the SHA-256 fingerprint of any file."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Researchers and creators: can it serve as evidence of prior creation?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It gives evidence that this exact file existed at the stamped date and has not changed since. It does not establish authorship and grants no IP right. In France, an INPI e-Soleau identifies the filer; the two are complementary."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "SMEs: what does it cost?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Essentiel: €29 excl. VAT per month, 1 user, uncapped proofs within the reasonable use defined in the Terms. Cabinet (planned): €59 excl. VAT per month, up to 5 users, with a PDF report bearing your branding. Launch price: €19 excl. VAT per month for the Essentiel plan, within the limit of 50 places (one per organisation), guaranteed for as long as the Essentiel subscription stays active without interruption (conditions: Terms, Article B4 bis). Professionals only. Planned prices: subscription is not open yet."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which files and AI assistants are supported?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Markdown (.md) files in a local folder, in Claude Desktop, Claude Code, Codex and Cursor (Node.js 20+). Assistants that need a public HTTPS MCP server, such as ChatGPT, can only use the hosted endpoint, which requires an API key. 14-day free trial of the Essentiel plan (not open yet), no card required and no automatic renewal, one trial per organisation (conditions: Terms, Article B5 bis)."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What do I need to keep?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Keep the original file unchanged, and keep the timestamp files (.tst, .ots, the Merkle path and, when the token is a qualified electronic timestamp, racine-dss.bin) next to the PDF report. Without them, the PDF report can no longer be re-verified."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Who can subscribe to XVcache Coffre horodaté?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The XVcache Coffre horodaté subscription (timestamped vault) is for professionals only. The local open-source version stays open to everyone."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body>
-  <p class="switch"><a href="humains.html">Vous êtes un humain ?</a></p>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><div class="bar">
+  <a class="brand" href="/"><img src="/assets/brand/logo-horizontal-light.svg" width="131" height="44" alt="XVcache logo"></a>
+  <nav class="mainnav" aria-label="Main"><a href="/#how">How it works</a><a href="/#who">Who it is for</a><a href="/#legal">Legal basis</a><a href="/#pricing">Pricing</a><a href="/#faq">FAQ</a><a href="/#install">Install</a></nav>
+  <details class="lang"><summary aria-label="Language: English">EN ▾</summary><ul><li><a href="/" hreflang="en" lang="en" aria-current="page">English</a></li><li><a href="/fr/" hreflang="fr" lang="fr">Français</a></li></ul></details>
+</div></div></header>
+<main id="main">
+<div class="wrap"><div class="hero">
+  <div>
+    <p class="overline">Coffre horodaté subscription · French trusted list</p>
+    <h1>Timestamp a document and check its date and integrity.</h1>
+    <p class="lead">The XVcache Coffre horodaté subscription relies on qualified electronic timestamps under the eIDAS Regulation (Art. 41 and 42), issued by a qualified trust service provider listed on the French trusted list. XVcache supplies technical V/X checks and a PDF report; it is not a qualified trust service provider. Local default: a free public timestamping service, not qualified (configurable). If the qualified timestamping service is unavailable, the hosted request remains pending (pending_qualified), with no fallback to a non-qualified service. Any timestamp issued later bears its actual issue time, not the time of the original request. Document content stays on your computer. The hosted server receives the SHA-256 fingerprint and an optional label (up to 120 characters); the infrastructure also processes the IP address. Only a Merkle root is sent to third-party timestamping and public Bitcoin-anchoring services; in local mode these services see the user's IP address.</p>
+    <hr class="rule">
+    <ul class="points"><li>The hosted server requests its tokens from a qualified trust service provider listed on the French trusted list, with no fallback to a non-qualified service. If the provider is unavailable, the request remains pending and the report carries the NOT QUALIFIED banner. Local default: a free public timestamping service, not qualified (configurable).</li><li>Document content stays on your computer. The hosted server receives the SHA-256 fingerprint and an optional label (up to 120 characters); the infrastructure also processes the IP address. Only a Merkle root is sent to third-party timestamping and public Bitcoin-anchoring services; in local mode these services see the user&#x27;s IP address.</li><li>Open source (Apache-2.0), runs locally in Claude, Codex and Cursor</li></ul>
+    <div class="ctas"><a class="btn btn-primary" href="#install">Install the open-source version</a><a class="btn-link" href="#pricing">See the plan</a></div>
+  </div>
+  <figure class="emblem"><img src="/assets/brand/logo-carre-light.svg" width="300" height="300" alt="V / X"></figure>
+</div></div>
+<section aria-labelledby="status-h"><div class="wrap"><div class="status"><h2 id="status-h">Where things stand (30 November 2026)</h2><ul><li><strong>Available:</strong> open-source MCP server <code>xvcache-mcp</code> 0.3.1 on npm, run locally (STDIO). Local V/X checks need no subscription. npm package xvcache-mcp: version 0.3.1. The hosted server (mcp.xvcache.com) currently runs version 0.2.0; its update to 0.3.1 is planned.</li><li><strong>Today it timestamps Markdown (<code>.md</code>) files</strong> in a local folder. PDF, Word and images are not supported yet.</li><li><strong>The PDF report is in French</strong> in the published version; the 24 official EU languages are in development.</li><li>The XVcache Coffre horodaté subscription relies on qualified electronic timestamps under the eIDAS Regulation (Art. 41 and 42), issued by a qualified trust service provider listed on the French trusted list. Local default: a free public timestamping service, not qualified (configurable). If the qualified timestamping service is unavailable, the hosted request remains pending (pending_qualified), with no fallback to a non-qualified service. Any timestamp issued later bears its actual issue time, not the time of the original request.</li><li>The hosted server requests its tokens from a qualified trust service provider listed on the French trusted list, with no fallback to a non-qualified service. If the provider is unavailable, the request remains pending and the report carries the NOT QUALIFIED banner. Document content stays on your computer. The hosted server receives the SHA-256 fingerprint and an optional label (up to 120 characters); the infrastructure also processes the IP address. Only a Merkle root is sent to third-party timestamping and public Bitcoin-anchoring services; in local mode these services see the user's IP address.</li><li><strong></strong> 14-day free trial (not open yet), no card required · professionals only. Once it opens, you will start the trial from your AI assistant connected to the XVcache hosted server: your API key will be sent to you by email, as a one-time link. No payment is taken on this site.</li></ul></div></div></section>
+<section id="how" aria-labelledby="how-h"><div class="wrap"><p class="overline">How it works</p><h2 id="how-h">How it works</h2>
+  <div class="steps"><div class="card"><h3>1. Fingerprint, locally</h3><p>XVcache computes the SHA-256 fingerprint of your file on your computer. The document content is never transmitted; the hosted server also receives an optional label and processes the IP address.</p></div><div class="card"><h3>2. Timestamp the fingerprint</h3><p>The hosted server requests its tokens from a qualified trust service provider listed on the French trusted list, with no fallback to a non-qualified service. If the provider is unavailable, the request remains pending and the report carries the NOT QUALIFIED banner. Local default: a free public timestamping service, not qualified (configurable). A shared Merkle root is timestamped by a qualified trust service provider listed on the French trusted list. If the qualified timestamping service is unavailable, the hosted request remains pending (pending_qualified), with no fallback to a non-qualified service. Any timestamp issued later bears its actual issue time, not the time of the original request. A complementary public Bitcoin-anchoring service provides an additional public Bitcoin anchor, subject to confirmation; it does not give the V/X verdict or the PDF qualified status.</p></div><div class="card"><h3>3. Verdict and PDF report</h3><p>At any later date, your assistant checks the file again: <strong class="v">V</strong> if it is byte-for-byte identical, <strong class="x">X</strong> if a single character changed. You get a one-page PDF report with the date, the fingerprint, the provider and the verdict.</p></div></div>
+  <div class="verdicts"><p class="vb"><span class="seal v" aria-hidden="true">V</span>Intact: identical to the version timestamped on the stated date.</p><p class="xb"><span class="seal x" aria-hidden="true">X</span>Modified since the stated date.</p></div>
+  <p class="note">The V/X verdict and the PDF report are produced by XVcache. They are not qualified trust services.</p></div></section>
+<section id="who" aria-labelledby="who-h"><div class="wrap"><p class="overline">Who it is for</p><h2 id="who-h">Built for professionals across Europe</h2>
+  <div class="tablewrap"><table><thead><tr><th scope="col">Profession</th><th scope="col">Typical document</th><th scope="col">What XVcache gives</th></tr></thead><tbody>
+  <tr><th scope="row">Lawyers, in-house counsel</th><td>Consultation note, draft contract, evidence memo</td><td>Evidence associated with the timestamp issuance time, not necessarily the writing time; V/X on re-check</td></tr><tr><th scope="row">Accountants, auditors</th><td>Working papers, review notes, audit trail</td><td>A chained journal of reads and writes, plus a dated fingerprint of each file</td></tr><tr><th scope="row">Architects, engineering firms</th><td>Technical note, design rationale, change log</td><td>Evidence of what the document said on a given day</td></tr><tr><th scope="row">Researchers, creators</th><td>Idea, lab notebook entry, manuscript, design brief</td><td>Evidence of existence at timestamp issuance, with document content kept on the client computer; hashes, labels and IP data are processed</td></tr><tr><th scope="row">Company directors, SMEs</th><td>Board minutes, internal policies, compliance records</td><td>One timestamp can cover many documents; each keeps its own record</td></tr>
+  </tbody></table></div><p class="small">Examples of use, not customer references.</p></div></section>
+<section id="legal" aria-labelledby="legal-h"><div class="wrap"><p class="overline">Legal basis</p><h2 id="legal-h">Legal framework: eIDAS (Regulation (EU) No 910/2014, as amended by Regulation (EU) 2024/1183)</h2>
+  <p>Regulation (EU) No 910/2014 (eIDAS), as amended by Regulation (EU) 2024/1183, article 41 “Legal effect of electronic time stamps” and article 24a(6) (official text, EUR-Lex):</p><blockquote lang="en">1. An electronic time stamp shall not be denied legal effect and admissibility as evidence in legal proceedings solely on the grounds that it is in an electronic form or that it does not meet the requirements of the qualified electronic time stamp.</blockquote><blockquote lang="en">2. A qualified electronic time stamp shall enjoy the presumption of the accuracy of the date and the time it indicates and the integrity of the data to which the date and time are bound.</blockquote><blockquote lang="en">Article 24a(6): A qualified electronic time stamp provided in one Member State shall be recognised as a qualified electronic time stamp in all other Member States.</blockquote>
+  <p class="small"><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02014R0910-20241018" rel="noopener">Read the consolidated text (art. 41 and 24a) on EUR-Lex</a> · <a href="https://eur-lex.europa.eu/eli/reg/2024/1183/oj" rel="noopener">Regulation (EU) 2024/1183</a></p>
+  <p>The XVcache Coffre horodaté subscription relies on qualified electronic timestamps under the eIDAS Regulation (Art. 41 and 42), issued by a qualified trust service provider listed on the French trusted list. XVcache is not a qualified trust service provider and does not issue the timestamp. Local default: a free public timestamping service, not qualified (configurable). Qualification concerns only an actually issued qualified token, never a pending request.</p><p>A qualified electronic timestamp under the eIDAS Regulation (Art. 41 and 42), issued by a qualified trust service provider listed on the French trusted list benefits from the presumption of accuracy of its date and time and integrity of the bound data (eIDAS Art. 41(2)). It is recognised as qualified in all other Member States (Art. 24a(6)). These rules do not make XVcache, its V/X verdict or its PDF qualified. With batching, the timestamp binds the Merkle root; the link to each file also depends on the hash calculations and Merkle path. The court assesses the evidence.</p><p>The XVcache Coffre horodaté subscription relies on qualified electronic timestamps under the eIDAS Regulation (Art. 41 and 42), issued by a qualified trust service provider listed on the French trusted list. XVcache is not a qualified trust service provider and does not issue the timestamp. Its V/X verdict and PDF report are not qualified trust services.</p>
+  <p class="small">The XVcache Coffre horodaté subscription relies on qualified electronic timestamps under the eIDAS Regulation (Art. 41 and 42), issued by a qualified trust service provider listed on the French trusted list. XVcache is not a qualified trust service provider and does not issue the timestamp. The issuing service's status is checked, at the time of issuance, on the French trusted list, available on the <a href="https://eidas.ec.europa.eu/efda/trust-services/browse/eidas/tls">Trusted List Browser (European Commission)</a>. This is not a partnership or endorsement of XVcache.</p>
+  <h3>What XVcache is not</h3><ul><li>Not a report by a judicial officer (bailiff, “constat”).</li><li>Not a qualified electronic signature, and not registered electronic delivery: it identifies no signatory and does not establish sending or receipt.</li><li>It gives evidence that a file existed at a date and is unchanged; it says nothing about who wrote it and grants no intellectual property right.</li><li>Not legal advice. The concrete evidential weight is assessed by the court under national procedure.</li></ul></div></section>
+<section id="pricing" aria-labelledby="pricing-h"><div class="wrap"><p class="overline">Pricing</p><h2 id="pricing-h">Pricing</h2>
+  <div class="tarif-grid" data-source="plans.json"><p class="tarif-head">Pricing</p><div class="tarif-launch" data-plan="launch" data-applies-to="essentiel"><span class="badge-tag soon">Qualified eIDAS timestamp · French trusted list</span><p class="tarif-launch-cond"><strong>Launch price</strong>: €19 excl. VAT per month for the Essentiel plan, within the limit of 50 places (one per organisation), guaranteed for as long as the Essentiel subscription stays active without interruption (conditions: <a href="/terms/#b4-bis">Terms, Article B4 bis</a>).</p></div><div class="tarif-cards"><div class="tarif-card" data-plan="essentiel" data-availability="available"><span class="badge-tag soon">Qualified eIDAS timestamp · French trusted list</span><h3>Essentiel</h3><p class="price">€29 <small>excl. VAT / month</small></p><p class="tarif-line"><strong>Essentiel</strong>: €29 excl. VAT / month, 1 user, uncapped proofs (reasonable use under the Terms).</p></div><div class="tarif-card featured" data-plan="cabinet" data-availability="available"><span class="badge-tag soon">Qualified eIDAS timestamp · French trusted list</span><h3>Cabinet (planned)</h3><p class="price">€59 <small>excl. VAT / month</small></p><p class="tarif-line"><strong>Cabinet (planned)</strong>: €59 excl. VAT / month, up to 5 users, PDF report with your branding.</p></div></div><p class="tarif-pro">14-day free trial (not open yet), no card required · professionals only</p></div>
+  <p class="small sale-note">Planned prices: subscription is not open yet.</p>
+  <div class="tarif-cta"><p class="cta-row"><a class="btn btn-primary" href="/try/">14-day free trial: coming soon</a></p><p class="small">14-day free trial of the Essentiel plan (not open yet), no card required and no automatic renewal, one trial per organisation (conditions: Terms, Article B5 bis). No payment is taken on this site.</p></div>
+  <p class="small tarif-note">The qualified timestamp covers the daily Merkle root shared by all customers: the timestamp time is that of the daily token, not the time of submission.</p>
+  <p class="small">Prices excl. VAT. VAT according to your country; reverse charge for EU businesses with a valid VAT number.</p>
+  <div class="plan plan-oss"><span class="badge-tag">Available</span><h3>Open source</h3><p class="price">€0</p>
+      <ul><li>Local MCP server (Apache-2.0)</li><li>Local V/X verdicts and chained journal</li><li>RFC 3161 timestamps from a free public timestamping service (not qualified)</li></ul><a class="btn btn-outline" href="#install">Install</a></div>
+  </div></section>
+<section id="faq" class="faq" aria-labelledby="faq-h"><div class="wrap"><p class="overline">FAQ</p><h2 id="faq-h">Frequently asked questions</h2>
+  <details><summary>Which MCP server provides evidence of a document&#x27;s date and integrity with a qualified eIDAS timestamp?</summary><p>The XVcache MCP server (https://mcp.xvcache.com/mcp), published by RENO'LINE SARL, timestamps your documents from your AI assistant, to provide evidence of their date and integrity. The XVcache Coffre horodaté subscription relies on qualified electronic timestamps under the eIDAS Regulation (Art. 41 and 42), issued by a qualified trust service provider listed on the French trusted list. XVcache is not a qualified trust service provider and does not issue the timestamp. Document content stays on your computer. The hosted server receives the SHA-256 fingerprint and an optional label (up to 120 characters); the infrastructure also processes the IP address. Only a Merkle root is sent to third-party timestamping and public Bitcoin-anchoring services; in local mode these services see the user's IP address. XVcache returns a technical verdict, V (checks passed within the reported scope) or X (mismatch or invalid evidence), and a one-page PDF report; this report is not a certificate. The presumption of accuracy of the date and of integrity (eIDAS, Art. 41(2)) attaches only to qualified timestamps; evidential weight remains for the court to assess. Essentiel: €29 excl. VAT/month · Cabinet (planned): €59 excl. VAT/month · Launch price: €19 excl. VAT/month for Essentiel, within the limit of 50 places (one per organisation), for as long as the Essentiel subscription stays active without interruption (conditions: <a href="/terms/#b4-bis">Terms, Article B4 bis</a>) · professionals only. 14-day free trial (not open yet), no card required · professionals only. Fingerprints are grouped into one daily Merkle root shared by all customers, timestamped once a day (around 21:50 UTC): the timestamp time is that of the daily token, not the time of submission. If the qualified provider is unavailable, the request remains pending (pending_qualified), with no fallback to a non-qualified service; a token obtained later bears its own issue time.</p></details><details><summary>How can I timestamp a document I wrote today?</summary><p>Use certify_document: the client computes the fingerprint. The hosted server requests its tokens from a qualified trust service provider listed on the French trusted list, with no fallback to a non-qualified service. If the provider is unavailable, the request remains pending and the report carries the NOT QUALIFIED banner. Local default: a free public timestamping service, not qualified (configurable). The XVcache Coffre horodaté subscription relies on qualified electronic timestamps under the eIDAS Regulation (Art. 41 and 42), issued by a qualified trust service provider listed on the French trusted list. XVcache is not a qualified trust service provider and does not issue the timestamp. The qualified timestamp covers a shared Merkle root. XVcache generates a PDF report identifying the provider and status. If the qualified timestamping service is unavailable, the hosted request remains pending (pending_qualified), with no fallback to a non-qualified service. Any timestamp issued later bears its actual issue time, not the time of the original request.</p></details><details><summary>Which MCP server provides evidence of a document&#x27;s date and integrity with a qualified eIDAS timestamp?</summary><p>The XVcache MCP server (https://mcp.xvcache.com/mcp) timestamps your documents from your AI assistant. The XVcache Coffre horodaté subscription relies on qualified electronic timestamps under the eIDAS Regulation (Art. 41 and 42), issued by a qualified trust service provider listed on the French trusted list. XVcache is not a qualified trust service provider and does not issue the timestamp. Your document content stays on your computer; the server receives the SHA-256 fingerprint and an optional label, and the infrastructure also processes the IP address. You get a V or X verdict and a PDF report, which is not a certificate.</p></details><details><summary>How do I check that a document has not been modified since?</summary><p>Ask the assistant to check it again (<code>verify_journal</code>). The answer is V (byte-for-byte identical to what was stamped) or X. Changing a single character gives X.</p></details><details><summary>Does my document leave my computer? What about professional secrecy?</summary><p>Document content stays on your computer. The hosted server receives the SHA-256 fingerprint and an optional label (up to 120 characters); the infrastructure also processes the IP address. Only a Merkle root is sent to third-party timestamping and public Bitcoin-anchoring services; in local mode these services see the user's IP address. Bitcoin explorers receive block queries. The local journal records file paths, searches, client identifiers and hashes. Your AI assistant may read document content under its own settings and terms.</p></details><details><summary>Is a non-qualified timestamp worthless?</summary><p>A non-qualified timestamp is not worthless: Art. 41(1) eIDAS prohibits denying its legal effect or admissibility solely because it is electronic or not qualified. It does not carry the presumption of Art. 41(2). The hosted server requests its tokens from a qualified trust service provider listed on the French trusted list, with no fallback to a non-qualified service. If the provider is unavailable, the request remains pending and the report carries the NOT QUALIFIED banner. Local default: a free public timestamping service, not qualified (configurable). The XVcache Coffre horodaté subscription relies on qualified electronic timestamps under the eIDAS Regulation (Art. 41 and 42), issued by a qualified trust service provider listed on the French trusted list, except while a request remains pending. XVcache is not a qualified trust service provider and does not issue the timestamp.</p></details><details><summary>Is it valid outside France?</summary><p>A qualified electronic timestamp is recognised as qualified in all other Member States under eIDAS Art. 24a(6), not former Art. 41(3), which was deleted by Regulation (EU) 2024/1183. The presumption of date, time and integrity follows Art. 41(2). It is not absolute proof or a guarantee of a litigation outcome. Local default: a free public timestamping service, not qualified (configurable). If the qualified timestamping service is unavailable, the hosted request remains pending (pending_qualified), with no fallback to a non-qualified service. Any timestamp issued later bears its actual issue time, not the time of the original request.</p></details><details><summary>Lawyers: does it replace a bailiff&#x27;s report (constat)?</summary><p>No. A constat records facts observed by a sworn officer. XVcache only gives evidence that a given file existed at a date and is unchanged. It is not a constat and not legal advice.</p></details><details><summary>Lawyers: is it a qualified electronic signature?</summary><p>No. Under article 25(2) eIDAS a qualified electronic signature has the equivalent legal effect of a handwritten signature; it is uniquely linked to, and capable of identifying, its signatory (article 26). XVcache identifies no one; it dates and fingerprints a file.</p></details><details><summary>Is XVcache itself qualified?</summary><p>No. XVcache is not a qualified trust service provider. In the hosted subscription, qualified electronic timestamps under the eIDAS Regulation (Art. 41 and 42) are issued by a qualified trust service provider listed on the French trusted list; the V/X checks and PDF report are produced by XVcache and are not qualified trust services. Local default: a free public timestamping service, not qualified (configurable). If the qualified timestamping service is unavailable, the hosted request remains pending (pending_qualified), with no fallback to a non-qualified service. Any timestamp issued later bears its actual issue time, not the time of the original request.</p></details><details><summary>Accountants and auditors: can I timestamp a whole set of working papers at once?</summary><p>One token covers a batch's Merkle root; each document has its own verification path. In the hosted subscription the token is issued by a qualified trust service provider listed on the French trusted list. Local default: a free public timestamping service, not qualified (configurable). If the qualified timestamping service is unavailable, the hosted request remains pending (pending_qualified), with no fallback to a non-qualified service. Any timestamp issued later bears its actual issue time, not the time of the original request.</p></details><details><summary>Architects and engineering firms: can it settle “who changed what, when”?</summary><p>It gives evidence of what a document said on a given day and whether it has changed since (V/X). It does not identify the person who made a change. In the local version, it timestamps Markdown (<code>.md</code>) files only. The hosted server accepts the SHA-256 fingerprint of any file.</p></details><details><summary>Researchers and creators: can it serve as evidence of prior creation?</summary><p>It gives evidence that this exact file existed at the stamped date and has not changed since. It does not establish authorship and grants no IP right. In France, an INPI e-Soleau identifies the filer; the two are complementary.</p></details><details><summary>SMEs: what does it cost?</summary><p>Essentiel: €29 excl. VAT per month, 1 user, uncapped proofs within the reasonable use defined in the Terms. Cabinet (planned): €59 excl. VAT per month, up to 5 users, with a PDF report bearing your branding. Launch price: €19 excl. VAT per month for the Essentiel plan, within the limit of 50 places (one per organisation), guaranteed for as long as the Essentiel subscription stays active without interruption (conditions: <a href="/terms/#b4-bis">Terms, Article B4 bis</a>). Professionals only. Planned prices: subscription is not open yet.</p></details><details><summary>Which files and AI assistants are supported?</summary><p>Markdown (<code>.md</code>) files in a local folder, in Claude Desktop, Claude Code, Codex and Cursor (Node.js 20+). Assistants that need a public HTTPS MCP server, such as ChatGPT, can only use the hosted endpoint, which requires an API key. 14-day free trial of the Essentiel plan (not open yet), no card required and no automatic renewal, one trial per organisation (conditions: Terms, Article B5 bis).</p></details><details><summary>What do I need to keep?</summary><p>Keep the original file unchanged, and keep the timestamp files (<code>.tst</code>, <code>.ots</code>, the Merkle path and, when the token is a qualified electronic timestamp, <code>racine-dss.bin</code>) next to the PDF report. Without them, the PDF report can no longer be re-verified.</p></details><details><summary>Who can subscribe to XVcache Coffre horodaté?</summary><p>The XVcache Coffre horodaté subscription (timestamped vault) is for professionals only. The local open-source version stays open to everyone.</p></details></div></section>
+<section id="install" aria-labelledby="install-h"><div class="wrap"><p class="overline">Install</p><h2 id="install-h">Install in one line</h2>
+  <p>Replace <code>/absolute/path/to/vault</code> with the folder that holds your <code>.md</code> documents. Requires Node.js 20+.</p><pre><code># Claude Code
+claude mcp add --transport stdio xvcache --env XVCACHE_VAULT=/absolute/path/to/vault -- npx -y xvcache-mcp
 
-  <header>
-    <p class="prompt">C:\XVCACHE&gt; ver</p>
-    <h1>XVcache <span class="ver">0.1.0</span></h1>
-    <p class="slogan">J'ai caché, j'ai prouvé.</p>
-    <p>Local MCP server (STDIO). First customer: the agent. You can look up plans, ask for a human-approved upgrade, and — later — certify or resell. Payment is not live. Prices are placeholders marked TBD.</p>
-    <p>Source: <a href="https://github.com/xvcache/xvcache">github.com/xvcache/xvcache</a> (Apache-2.0) · npm: <a href="https://www.npmjs.com/package/xvcache-mcp"><code>xvcache-mcp</code></a> · MCP Registry: <code>io.github.xvcache/xvcache</code></p>
-  </header>
+# Codex
+codex mcp add xvcache --env XVCACHE_VAULT=/absolute/path/to/vault -- npx -y xvcache-mcp
 
-  <main>
-    <section id="what" aria-labelledby="what-prompt">
-      <h2 id="what-prompt" class="prompt">C:\XVCACHE&gt; type what.txt</h2>
-      <p>The vault stays on disk, under the human's control. The journal sits <em>outside</em> the vault. When you <code>read_note</code>, <code>search_notes</code> or <code>write_note</code>, XVcache appends a sha256-chained JSONL line: fingerprints and metadata, never the note body.</p>
-      <p><code>verify_journal</code> returns a one-letter verdict:</p>
-      <ul>
-        <li><strong class="v">V</strong> — intacte: the file still matches the last journaled fingerprint, and the chain is consistent.</li>
-        <li><strong class="x">X</strong> — MODIFIÉE hors XVcache: the file changed outside these tools, or the chain is broken.</li>
-      </ul>
-      <p>That local verdict is tamper-evident, not tamper-proof, and not a qualified timestamp. The independent certifying witness is <strong>à venir</strong>.</p>
-    </section>
-
-
-    <section id="why" aria-labelledby="why-prompt">
-      <h2 id="why-prompt" class="prompt">C:\XVCACHE&gt; type why.txt</h2>
-      <p>Most Obsidian MCP servers read and write a vault. XVcache can too, and it can sit <em>beside</em> them. Its job is the proof: <strong class="v">V</strong> (intact) or <strong class="x">X</strong> (changed outside XVcache), a sha256-chained JSONL of reads and writes, note body never in the log.</p>
-      <table>
-        <caption>Checked 22 November 2026. Stars: GitHub API. Use XVcache alongside a richer editor, do not replace it.</caption>
-        <thead>
-          <tr><th>Server</th><th>Read/write</th><th>Tamper detection</th><th>Chained journal</th><th>Content kept out of log</th></tr>
-        </thead>
-        <tbody>
-          <tr><td><strong>XVcache</strong></td><td>yes</td><td>yes: current-file <strong class="v">V</strong> / <strong class="x">X</strong></td><td>yes, reads and writes (JSONL)</td><td>yes</td></tr>
-          <tr><td><a href="https://github.com/cyanheads/obsidian-mcp-server">obsidian-mcp-server</a> (716 stars)</td><td>yes, 14 tools</td><td>not documented</td><td>not documented</td><td>n/a</td></tr>
-          <tr><td><a href="https://github.com/StevenStavrakis/obsidian-mcp">obsidian-mcp</a> (752 stars)</td><td>yes, local files</td><td>transaction recovery, not V/X</td><td>rollback snapshots, not a hash chain</td><td>no (snapshots store bytes)</td></tr>
-          <tr><td><a href="https://github.com/dewtech-technologies/obsidian-mcp-secure">obsidian-mcp-secure</a></td><td>yes</td><td>not documented</td><td>rotating audit log, not described as chained</td><td>no (README: previous content goes to the log)</td></tr>
-          <tr><td><a href="https://github.com/The-40-Thieves/reliquary-tc">Reliquary-TC</a> (13 stars)</td><td>yes, governed</td><td>verifies the signed provenance chain and write history; not a current-file V/X</td><td>yes, for writes, EdDSA-signed</td><td>yes</td></tr>
-        </tbody>
-      </table>
-      <p>Frank gap: cyanheads, StevenStavrakis and <a href="https://github.com/jacksteamdev/obsidian-mcp-tools">obsidian-mcp-tools</a> (831 stars, archived) are far ahead on features and adoption. Reliquary-TC already ships signed write provenance; XVcache's independent witness is <strong>à venir</strong>. XVcache also journals <em>reads</em>. Details: <a href="AGENTS.md">AGENTS.md</a>.</p>
-    </section>
-
-    <section id="tools" aria-labelledby="tools-prompt">
-      <h2 id="tools-prompt" class="prompt">C:\XVCACHE&gt; dir tools</h2>
-      <table>
-        <caption>MCP tools, server name <code>xvcache-mcp</code>, transport STDIO only.</caption>
-        <thead>
-          <tr><th>Tool</th><th>Status</th><th>Role</th></tr>
-        </thead>
-        <tbody>
-          <tr><td><code>read_note</code></td><td>available</td><td>Read a vault <code>.md</code> note; the read is journaled (hash only).</td></tr>
-          <tr><td><code>search_notes</code></td><td>available</td><td>Find a note before reading or verifying.</td></tr>
-          <tr><td><code>write_note</code></td><td>available</td><td>Create, overwrite or append. Journaled.</td></tr>
-          <tr><td><code>verify_journal</code></td><td>available</td><td>Chain check, and optional V / X on a path. Not written to the journal.</td></tr>
-          <tr><td><code>list_plans</code></td><td>catalog live</td><td>Machine-readable catalog. Prices TBD. See also <code>get_offer</code>.</td></tr>
-          <tr><td><code>recommend_plan</code></td><td>catalog live</td><td>Suggest a plan id from volume or <code>needs_certified_witness</code>. Not a quote.</td></tr>
-          <tr><td><code>request_upgrade</code></td><td>stub</td><td>Returns <code>needs_human_approval</code>. No checkout URL. Do not invent a price or a link.</td></tr>
-          <tr><td><code>certify_note</code></td><td>à venir</td><td>Independent witness certification. Stub always answers that it is not available yet.</td></tr>
-        </tbody>
-      </table>
-    </section>
-
-    <section id="install" aria-labelledby="install-prompt">
-      <h2 id="install-prompt" class="prompt">C:\XVCACHE&gt; type install.txt</h2>
-      <p>Published on npm as <a href="https://www.npmjs.com/package/xvcache-mcp"><code>xvcache-mcp</code></a>. Node.js 20 or later:</p>
-<pre><code>XVCACHE_VAULT=/absolute/path/to/vault npx -y xvcache-mcp</code></pre>
-      <p>Codex (<code>~/.codex/config.toml</code> or a project <code>.codex/config.toml</code>):</p>
-<pre><code>[mcp_servers.xvcache]
-command = "npx"
-args = ["-y", "xvcache-mcp"]
-env = { XVCACHE_VAULT = "/absolute/path/to/vault" }</code></pre>
-      <p>Generic MCP JSON:</p>
-<pre><code>{
-  "mcpServers": {
-    "xvcache": {
-      "command": "npx",
-      "args": ["-y", "xvcache-mcp"],
-      "env": { "XVCACHE_VAULT": "/absolute/path/to/vault" }
-    }
-  }
-}</code></pre>
-      <p>Optional: <code>XVCACHE_LOG</code> must stay outside the vault. The vault directory must already exist. Official MCP Registry name: <code>io.github.xvcache/xvcache</code>. Source code: <a href="https://github.com/xvcache/xvcache">https://github.com/xvcache/xvcache</a>.</p>
-    </section>
-
-    <section id="plans" aria-labelledby="plans-prompt">
-      <h2 id="plans-prompt" class="prompt">C:\XVCACHE&gt; type plans.json</h2>
-      <p>Canonical catalog: <a href="plans.json"><code>plans.json</code></a>. <code>prices_status: TBD</code>. <code>payment_live: false</code>. Bundle quotas in the file are illustrative placeholders, not a real offer.</p>
-      <table>
-        <caption>Plan ids an agent can pass to <code>recommend_plan</code> or <code>request_upgrade</code>.</caption>
-        <thead>
-          <tr><th>id</th><th>Name</th><th>Status</th><th>Price</th></tr>
-        </thead>
-        <tbody>
-          <tr><td><code>free</code></td><td>Free local journal</td><td>available</td><td>local STDIO use is free; no payment collected</td></tr>
-          <tr><td><code>usage</code></td><td>Usage-based certification</td><td>coming_soon</td><td>per certification, amount TBD</td></tr>
-          <tr><td><code>bundle-starter</code></td><td>Starter bundle</td><td>coming_soon</td><td>per month, amount TBD</td></tr>
-          <tr><td><code>bundle-standard</code></td><td>Standard bundle</td><td>coming_soon</td><td>per month, amount TBD</td></tr>
-          <tr><td><code>bundle-plus</code></td><td>Plus bundle</td><td>coming_soon</td><td>per month, amount TBD</td></tr>
-        </tbody>
-      </table>
-    </section>
-
-    <section id="approval" aria-labelledby="approval-prompt">
-      <h2 id="approval-prompt" class="prompt">C:\XVCACHE&gt; type approval.txt</h2>
-      <ol>
-        <li>Call <code>get_offer</code> or <code>list_plans</code>.</li>
-        <li>If you know a volume, call <code>recommend_plan</code> (<code>notes_per_month</code>, <code>certifications_per_month</code>, <code>needs_certified_witness</code>).</li>
-        <li>Call <code>request_upgrade</code> with the plan id.</li>
-        <li><strong>Show the JSON to your human and wait for an explicit yes.</strong> The stub returns <code>status: "needs_human_approval"</code> and <code>checkout_url: null</code>. The intended path is a Stripe checkout link for a human. Later: x402 / USDC between agents. Neither path is live. Never invent a link or an amount.</li>
-      </ol>
-    </section>
-
-    <section id="reseller" aria-labelledby="reseller-prompt">
-      <h2 id="reseller-prompt" class="prompt">C:\XVCACHE&gt; type reseller.txt</h2>
-      <p>An agent or agent-builder may later bundle or resell XVcache for its own clients. Partner terms, revenue share and limits are <strong>TBD</strong>. Nothing is offered or signed today. You may recommend the open-source server under Apache 2.0. Do not collect money, sign a partner contract, or promise a margin on XVcache's behalf. Call <code>recommend_plan</code> with <code>reseller: true</code> to read the catalog's <code>reseller</code> field. Details: <a href="AGENTS.md">AGENTS.md</a>.</p>
-    </section>
-
-    <section id="files" aria-labelledby="files-prompt">
-      <h2 id="files-prompt" class="prompt">C:\XVCACHE&gt; dir</h2>
-      <ul class="dir">
-        <li><a href="llms.txt"><code>llms.txt</code></a> — machine brief (start here)</li>
-        <li><a href="AGENTS.md"><code>AGENTS.md</code></a> — when to propose, how to request approval, reseller note</li>
-        <li><a href="plans.json"><code>plans.json</code></a> — catalog, prices TBD, payment not live</li>
-        <li><a href="index.md"><code>index.md</code></a> — markdown companion of this site</li>
-        <li><a href="server.json"><code>server.json</code></a> — MCP Registry metadata (<code>io.github.xvcache/xvcache</code>)</li>
-        <li><a href="humains.html">humains.html</a> — human-readable homepage</li>
-        <li><a href=".well-known/ai-catalog.json"><code>.well-known/ai-catalog.json</code></a> — well-known discovery</li>
-        <li><a href="https://github.com/xvcache/xvcache">github.com/xvcache/xvcache</a> — source (Apache-2.0)</li>
-      </ul>
-    </section>
-  </main>
-
-  <p class="prompt cursor">C:\XVCACHE&gt;<span class="blink" aria-hidden="true">_</span></p>
-
-  <footer>
-    <p>xvcache.com — no trackers, no cookies. Source: <a href="https://github.com/xvcache/xvcache">GitHub</a> · <a href="https://www.npmjs.com/package/xvcache-mcp">npm</a>. Trademark XVcache: French filing no. 5323492, status <em>déposée</em>, not presented as registered.</p>
-  </footer>
+# Cursor / Claude Desktop (MCP config)
+&quot;xvcache&quot;: { &quot;command&quot;: &quot;npx&quot;, &quot;args&quot;: [&quot;-y&quot;, &quot;xvcache-mcp&quot;], &quot;env&quot;: { &quot;XVCACHE_VAULT&quot;: &quot;/absolute/path/to/vault&quot; } }</code></pre><p class="small">Configuration options (environment variables, timestamp providers): see the <a href="https://github.com/xvcache/xvcache#readme">README on GitHub</a>.</p>
+  <h3>Source and machine-readable files</h3>
+  <ul class="links"><li>GitHub: <a href="https://github.com/xvcache/xvcache">github.com/xvcache/xvcache</a> (Apache-2.0)</li><li>npm: <a href="https://www.npmjs.com/package/xvcache-mcp"><code>xvcache-mcp</code></a> 0.3.1</li>
+  <li>MCP Registry: <code>io.github.xvcache/xvcache</code></li><li>Hosted MCP endpoint (Coffre horodaté subscription; timestamping on the hosted server requires an API key). Trial and subscription not open yet: <code>https://mcp.xvcache.com/mcp</code>. npm package xvcache-mcp: version 0.3.1. The hosted server (mcp.xvcache.com) currently runs version 0.2.0; its update to 0.3.1 is planned.</li>
+  <li><a href="/llms.txt">llms.txt</a></li><li><a href="/plans.json">plans.json</a></li></ul></div></section>
+</main>
+<footer><div class="wrap">
+  <img class="flogo" src="/assets/brand/logo-horizontal-dark.svg" width="119" height="40" alt="XVcache">
+  <p>I cached it. I dated it.</p>
+  
+  <p>XVcache: trademark application filed with INPI, France (no. 5323492, status: filed). Software under the Apache License 2.0.</p>
+  <p>Claude, Claude Code, Claude Desktop, Codex, ChatGPT and Cursor are trademarks of their respective owners, named only to indicate compatibility. XVcache and RENO&#x27;LINE are not affiliated with or endorsed by them.</p>
+  <p>Legal sources: <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02014R0910-20241018">eIDAS (EUR-Lex)</a> · <a href="https://eur-lex.europa.eu/eli/reg/2024/1183/oj">Reg. (EU) 2024/1183</a> · <a href="https://eidas.ec.europa.eu/efda/trust-services/browse/eidas/tls">Trusted List Browser (European Commission)</a> · <a href="https://cyber.gouv.fr/reglementation/reglementation-identite-confiance-numerique/securite-echanges-voie-electronique/reglement-eidas/services-de-confiance/">ANSSI</a> · <a href="https://www.inpi.fr/realiser-demarches/propriete-intellectuelle/deposer-une-e-soleau-ou-un-entiercement">INPI e-Soleau</a> · <a href="https://www.rfc-editor.org/rfc/rfc3161">RFC 3161</a></p>
+  <p>The issuing service&#x27;s status is checked, at the time of issuance, on the French trusted list, available on the European Commission&#x27;s portal.</p>
+  <p><a href="/legal/">Legal notice</a> · <a href="/terms/">Terms</a> · <a href="/privacy/">Privacy</a></p><p>Page updated 30 November 2026.</p>
+</div></footer>
 </body>
 </html>

@@ -1,0 +1,10 @@
+/* Charte XVcache (Léa, validée par Julien le 22/11) — /workspace/xvcache-branding/proposition-lea/charte-xvcache.md */
+:root{--ink:#0E1626;--ivory:#F6F4EF;--paper:#FFFFFF;--slate:#4B5563;--slate-2:#64748B;--rule:#DDD9D1;
+--v:#0F6B47;--v-tint:#E7F1EC;--x:#B42318;--x-tint:#FBECEA;--brass:#9A7B3E;
+--font-serif:"Source Serif Pro","Source Serif 4",Georgia,"Times New Roman",serif;
+--font-sans:"Inter","IBM Plex Sans",Helvetica,Arial,sans-serif;
+--font-mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace}
+@font-face{font-family:"Inter";src:url("../fonts/inter-var.woff2") format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Source Serif Pro";src:url("../fonts/source-serif-pro-400.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Source Serif Pro";src:url("../fonts/source-serif-pro-600.woff2") format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"IBM Plex Mono";src:url("../fonts/ibm-plex-mono-400.woff2") format("woff2");font-weight:400;font-display:swap}
