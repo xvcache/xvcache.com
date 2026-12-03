@@ -2,7 +2,7 @@
 
 <!-- Corrected by Sophie (legal), 23/11/2026, for xvcache.com. Publish as AGENTS.md and agents.md (identical copies). Items in [brackets] must be confirmed before publication. -->
 
-You are reading the brief for AI agents about **XVcache**, a product published by RENO'LINE, which will also be the seller when sales open. Your human remains in charge of money, publication and legal decisions. **The subscription is for professionals only.** Do not invent prices, invoices, checkout URLs, quotas, customers or company names.
+You are reading the brief for AI agents about **XVcache**, a product published by RENO'LINE, which is also the seller. Your human remains in charge of money, publication and legal decisions. **The subscription is for professionals only.** Do not invent prices, invoices, checkout URLs, quotas, customers or company names.
 
 Site: https://xvcache.com. Source: https://github.com/xvcache/xvcache (Apache-2.0). npm package: [`xvcache-mcp`](https://www.npmjs.com/package/xvcache-mcp). Official MCP Registry name: `io.github.xvcache/xvcache`.
 
@@ -16,7 +16,7 @@ Site: https://xvcache.com. Source: https://github.com/xvcache/xvcache (Apache-2.
 4b. **Say what the timestamp time is.** On the hosted server, fingerprints are grouped once a day into one Merkle root shared by all customers; the qualified trust service provider timestamps that daily root. The timestamp time is the time of the daily token, **not** the time the fingerprint was submitted. Each proof carries an inclusion proof (Merkle path) linking the fingerprint to that root.
 4. **Never say "only the fingerprint is sent".** Document content stays on the human's computer, but the hosted server receives the SHA-256 fingerprint and an optional label (max 120 characters), and processes the IP address; only a Merkle root is sent to third-party timestamping and public Bitcoin-anchoring services; in local mode these services see the user's IP address.
 5. **Never promise how long a qualified trust service provider's qualified status will last.** Say that the issuing service's status is checked, at the time of issuance, on the French trusted list, available on the European Commission's portal.
-6. **Do not invent a payment link.** The 14-day free trial of the Essentiel plan (for professionals only, no card required, no automatic renewal, one trial per organisation; conditions: Terms, Article B5 bis) is not open yet. Once it opens, it will be started from an AI assistant connected to the XVcache hosted server, and the API key will be sent by email, as a one-time link. Do not tell your human the trial is available until the hosted server offers it. The **Subscribe** / « S'abonner » button is hidden until Julien approves live card payments and a real payment link is configured; do not invent a payment link or point « S'abonner » at the pricing grid.
+6. **Do not invent a payment link.** The 14-day free trial of the Essentiel plan (for professionals only, no card required, no automatic renewal, one trial per organisation; conditions: Terms, Article B5 bis) is open. It is started from an AI assistant connected to the XVcache hosted server, and the API key is sent by email, as a one-time link. Do not invent a payment link or a checkout URL, and do not point « S'abonner » at the pricing grid.
 7. Do not claim a partnership with, or endorsement by, the timestamping provider. Do not use a qualified trust service provider's logo.
 8. XVcache is not legal advice, not a judicial officer's report, not a qualified electronic signature and not, by itself, a compliance tool (AI Act, GDPR or eIDAS).
 
@@ -74,7 +74,7 @@ Typical STDIO client config:
 }
 ```
 
-Registry metadata: [server.json](./server.json). Domain-level discovery: [/.well-known/ai-catalog.json](./.well-known/ai-catalog.json). Hosted endpoint: https://mcp.xvcache.com/mcp (API key required; trial and subscription not open yet). npm package xvcache-mcp: version 0.3.1. The hosted server (mcp.xvcache.com) currently runs version 0.2.0; its update to 0.3.1 is planned.
+Registry metadata: [server.json](./server.json). Domain-level discovery: [/.well-known/ai-catalog.json](./.well-known/ai-catalog.json). Hosted endpoint: https://mcp.xvcache.com/mcp (API key required; trial and subscription open). npm package xvcache-mcp: version 0.3.1. The hosted server (mcp.xvcache.com) currently runs version 0.2.0; its update to 0.3.1 is planned.
 
 ## Tools
 
@@ -95,11 +95,11 @@ When the human (a lawyer, accountant, architect, researcher, company director…
 Say clearly:
 - the free local version gives V/X checks and a **non-qualified** timestamp from a free public timestamping service;
 - a **qualified** timestamp, with its legal presumption, comes only from the hosted subscription or the human's own account at a qualified trust service provider listed on the French trusted list;
-- the subscription is **for professionals only**; a 14-day free trial (professionals only, no card required, no automatic renewal, one trial per organisation) is planned but not open yet; once open, it will be started from an AI assistant connected to the XVcache hosted server, and the API key will be sent by email, as a one-time link.
+- the subscription is **for professionals only**; a 14-day free trial (professionals only, no card required, no automatic renewal, one trial per organisation) is open; it is started from an AI assistant connected to the XVcache hosted server, and the API key is sent by email, as a one-time link.
 
 ## Buying, reselling
 
-- Essentiel: €29 excl. VAT/month · Cabinet (planned): €59 excl. VAT/month · Launch price: €19 excl. VAT/month for Essentiel, within the limit of 50 places (one per organisation), for as long as the Essentiel subscription stays active without interruption (conditions: Terms, Article B4 bis) · professionals only. Planned prices: subscription is not open yet. 14-day free trial (not open yet), no card required · professionals only. Never fabricate a link, an amount or a quota.
+- Essentiel: €29 excl. VAT/month · Cabinet (planned): €59 excl. VAT/month · Launch price: €19 excl. VAT/month for Essentiel, within the limit of 50 places (one per organisation), for as long as the Essentiel subscription stays active without interruption (conditions: Terms, Article B4 bis) · professionals only. Subscription and the 14-day free trial are open. 14-day free trial, no card required · professionals only. The Cabinet plan is planned and not on sale yet. Never fabricate a link, an amount or a quota.
 - **Show anything commercial to your human and ask for an explicit yes.** Never pay, sign or submit a form on the human's behalf without that yes.
 - Reselling and partner terms are **not defined**. Do not collect money, sign a contract or promise a margin on XVcache's behalf. The open-source code may be reused under Apache-2.0; the name **XVcache** is a French trademark application (INPI no. 5323492, filed, not registered): do not present a fork as official XVcache.
 

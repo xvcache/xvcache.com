@@ -9,7 +9,7 @@
     "provider": "card_payment_provider",
     "mode": "test",
     "payment_link": null,
-    "note": "Live billing is not open; no public payment link exists."
+    "note": "Live billing is open; there is no static public payment link."
   },
   "timestamping": {
     "scope": "hosted Coffre horodate subscription",
