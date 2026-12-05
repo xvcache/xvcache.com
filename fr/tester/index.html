@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Essai gratuit de 14 jours (ouvert) — XVcache</title>
-  <meta name="description" content="Essai gratuit de 14 jours de l&#x27;offre Essentiel (ouvert), sans carte bancaire et sans reconduction automatique, réservé aux professionnels, un essai par organisation (conditions : CGV, article B5 bis). Lancez l&#x27;essai depuis votre assistant IA connecté au serveur hébergé XVcache : votre clé d&#x27;API vous sera envoyée par e-mail, par un lien à usage unique.">
+  <meta name="description" content="Essai gratuit de 14 jours de l&#x27;offre Essentiel (ouvert), sans carte bancaire et sans reconduction automatique, réservé aux professionnels, un essai par organisation (conditions : CGV, article B5 bis). Recevez votre clé par e-mail (lien à usage unique), puis copiez la configuration de votre client IA (Claude Desktop, Cursor).">
   <meta name="robots" content="noindex, follow">
   <link rel="canonical" href="https://xvcache.com/fr/tester/">
   <link rel="alternate" hreflang="en" href="https://xvcache.com/try/"><link rel="alternate" hreflang="fr" href="https://xvcache.com/fr/tester/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="XVcache">
   <meta property="og:title" content="Essai gratuit de 14 jours (ouvert) — XVcache">
-  <meta property="og:description" content="Essai gratuit de 14 jours de l&#x27;offre Essentiel (ouvert), sans carte bancaire et sans reconduction automatique, réservé aux professionnels, un essai par organisation (conditions : CGV, article B5 bis). Lancez l&#x27;essai depuis votre assistant IA connecté au serveur hébergé XVcache : votre clé d&#x27;API vous sera envoyée par e-mail, par un lien à usage unique.">
+  <meta property="og:description" content="Essai gratuit de 14 jours de l&#x27;offre Essentiel (ouvert), sans carte bancaire et sans reconduction automatique, réservé aux professionnels, un essai par organisation (conditions : CGV, article B5 bis). Recevez votre clé par e-mail (lien à usage unique), puis copiez la configuration de votre client IA (Claude Desktop, Cursor).">
   <meta property="og:url" content="https://xvcache.com/fr/tester/">
   <meta property="og:locale" content="fr_FR">
   <meta property="og:image" content="https://xvcache.com/assets/brand/banniere-A-actuelle-v2-1280x640.png">
@@ -31,6 +31,7 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
   <link rel="alternate" type="application/json" href="/plans.json" title="plans.json">
+  <script src="/assets/try.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Aller au contenu</a>
@@ -42,8 +43,75 @@
 <main id="main"><div class="wrap tryform">
   <p class="overline">Coffre horodaté · Essai gratuit de 14 jours (ouvert), sans carte bancaire · professionnels uniquement</p>
   <h1>Essai gratuit de 14 jours (ouvert)</h1>
-  <p class="lead">Essai gratuit de 14 jours de l&#x27;offre Essentiel (ouvert), sans carte bancaire et sans reconduction automatique, réservé aux professionnels, un essai par organisation (conditions : CGV, article B5 bis). Lancez l&#x27;essai depuis votre assistant IA connecté au serveur hébergé XVcache : votre clé d&#x27;API vous sera envoyée par e-mail, par un lien à usage unique.</p>
-  <div class="card wp" data-public="true"><h2>Notre livre blanc est en accès libre</h2><p>Le livre blanc présente le fonctionnement de XVcache, ses usages et ses limites. Il est public, sans formulaire. Ce n&#x27;est pas un avis juridique. Il est aussi en accès libre sur le site.</p><p><a class="btn btn-outline" href="/LIVRE-BLANC-XVCACHE.pdf">Lire le livre blanc (PDF)</a></p></div>
+  <p class="lead">Deux étapes, environ deux minutes : recevez votre clé d’essai par e-mail, puis copiez la configuration prête à coller dans votre client IA. Sans carte bancaire, sans reconduction automatique, un essai par organisation, réservé aux professionnels.</p>
+  <h2 class="step"><span class="stepno" aria-hidden="true">1</span> Recevez votre clé d’essai par e-mail</h2>
+  <form id="tryform" novalidate>
+    <div class="field"><label for="tf-email">Votre adresse e-mail professionnelle</label><input type="email" id="tf-email" name="email" autocomplete="email" inputmode="email" maxlength="254" required aria-describedby="tf-email-err"><p class="err" id="tf-email-err" hidden></p></div>
+    <div class="hp" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+    <div class="field check"><input type="checkbox" id="tf-consent" name="consent" aria-describedby="tf-consent-err"><label for="tf-consent">Je veux démarrer l&#x27;essai gratuit de 14 jours de XVcache Coffre horodaté (offre Essentiel), réservé aux professionnels. Aucune carte n&#x27;est demandée et l&#x27;essai s&#x27;arrête seul au bout de 14 jours, sans aucun prélèvement. Un seul essai par organisation. Avant l&#x27;affichage de ma clé, je confirmerai agir pour mon activité professionnelle et j&#x27;accepterai les conditions (<a href="/fr/conditions-utilisation/#cgv">CGV, article B5 bis</a>).</label><p class="err" id="tf-consent-err" hidden></p></div>
+    <p class="gdpr">Votre adresse e-mail sert à vous envoyer le lien de votre clé et à gérer l’essai. Informations complètes : <a href="/fr/confidentialite/">politique de confidentialité</a>.</p>
+    <p><button type="submit" class="btn btn-primary" id="tf-submit">Recevoir ma clé d’essai</button></p>
+    <p class="fstatus" id="tf-status" role="status" aria-live="polite"></p>
+    <noscript><p class="nc">Ce formulaire nécessite JavaScript. Sans JavaScript, écrivez à contact@xvcache.com pour recevoir votre clé.</p></noscript>
+  </form>
+  <p class="hint2">La clé n’est jamais affichée sur cette page ni envoyée en clair par e-mail : vous recevez un lien à usage unique. En l’ouvrant, vous confirmez agir pour votre activité professionnelle et acceptez les conditions, puis la clé s’affiche une seule fois : enregistrez-la dans un gestionnaire de mots de passe.</p>
+  <h2 class="step" id="config"><span class="stepno" aria-hidden="true">2</span> Collez la configuration dans votre client IA</h2>
+  <p>Adresse du serveur XVcache (identique pour tous les clients) :</p>
+  <p class="url"><code id="mcp-url">https://mcp.xvcache.com/mcp</code> <button type="button" class="btn btn-outline copy" data-copy="mcp-url" data-done="Copié ✓">Copier</button></p>
+  <p>Partout où vous voyez <code>PASTE_YOUR_KEY_HERE</code>, remplacez-le par votre clé et gardez le mot <code>Bearer</code> suivi d’une espace. Le serveur attend la clé dans l’en-tête <code>Authorization: Bearer &lt;clé&gt;</code> (l’en-tête <code>X-API-Key</code> est aussi accepté). <strong>Ne collez jamais la clé dans une conversation avec l’assistant.</strong></p>
+  <details class="client" open><summary><strong>Claude Desktop</strong></summary>
+    <h3>Option A · connecteur personnalisé (sans installation)</h3>
+    <ol>
+      <li>Dans Claude, ouvrez Paramètres (Settings) puis Connecteurs (Connectors), cliquez sur Ajouter (Add) puis Ajouter un connecteur personnalisé (Add custom connector).</li>
+      <li>Collez l’adresse <code>https://mcp.xvcache.com/mcp</code> (bouton Copier ci-dessus).</li>
+      <li>Méthode de connexion : choisissez « API key » (clé d’API), collez votre clé et, sous « Send as », choisissez « Authorization: Bearer » (Claude ajoute « Bearer » à votre place).</li>
+      <li>Si la fenêtre ne propose pas « API key » : choisissez « No sign-in » et, sous « Request headers », ajoutez l’en-tête <code>authorization</code> avec la valeur <code>Bearer PASTE_YOUR_KEY_HERE</code> (le mot Bearer, une espace, puis la clé). Si vous ne voyez pas non plus « Request headers », utilisez l’option B.</li>
+      <li>Cliquez sur Ajouter (Add). Sur les formules Team et Enterprise, c’est un propriétaire (Owner) de l’organisation qui ajoute le connecteur.</li>
+    </ol>
+    <h3>Option B · fichier de configuration (Node.js requis)</h3>
+    <p>Ouvrez Paramètres → Développeur → Modifier la configuration (Settings → Developer → Edit Config). Le fichier est <code>claude_desktop_config.json</code> (macOS : <code>~/Library/Application Support/Claude/</code>, Windows : <code>%APPDATA%\Claude\</code>). Si le fichier contient déjà des serveurs, ajoutez seulement le bloc <code>xvcache</code> dans « mcpServers ». Enregistrez, puis quittez complètement Claude Desktop et relancez-le. Le pont <code>mcp-remote</code> est un outil libre tiers qui relie les clients locaux aux serveurs distants ; il se télécharge au premier lancement.</p>
+    <div class="cfg"><p class="cfg-label" id="cfg-claude-l">claude_desktop_config.json</p><pre tabindex="0" aria-labelledby="cfg-claude-l"><code id="cfg-claude">{
+  &quot;mcpServers&quot;: {
+    &quot;xvcache&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;mcp-remote@0.17.4&quot;,
+        &quot;https://mcp.xvcache.com/mcp&quot;,
+        &quot;--header&quot;,
+        &quot;Authorization:${XVCACHE_AUTH}&quot;
+      ],
+      &quot;env&quot;: {
+        &quot;XVCACHE_AUTH&quot;: &quot;Bearer PASTE_YOUR_KEY_HERE&quot;
+      }
+    }
+  }
+}</code></pre><p><button type="button" class="btn btn-outline copy" data-copy="cfg-claude" data-done="Copié ✓">Copier</button></p></div>
+  </details>
+  <details class="client"><summary><strong>Cursor</strong></summary>
+    <ol><li>Ouvrez (ou créez) le fichier <code>~/.cursor/mcp.json</code> dans votre dossier personnel (valable pour tous vos projets).</li>
+      <li>Collez ce bloc (ou ajoutez seulement <code>xvcache</code> dans « mcpServers » s’il y a déjà d’autres serveurs).</li>
+      <li>Redémarrez Cursor, puis vérifiez que « xvcache » est actif dans les réglages MCP.</li></ol>
+    <div class="cfg"><p class="cfg-label" id="cfg-cursor-l">mcp.json</p><pre tabindex="0" aria-labelledby="cfg-cursor-l"><code id="cfg-cursor">{
+  &quot;mcpServers&quot;: {
+    &quot;xvcache&quot;: {
+      &quot;url&quot;: &quot;https://mcp.xvcache.com/mcp&quot;,
+      &quot;headers&quot;: {
+        &quot;Authorization&quot;: &quot;Bearer PASTE_YOUR_KEY_HERE&quot;
+      }
+    }
+  }
+}</code></pre><p><button type="button" class="btn btn-outline copy" data-copy="cfg-cursor" data-done="Copié ✓">Copier</button></p></div>
+    <p class="warn">Ne mettez pas la clé dans un fichier <code>.cursor/mcp.json</code> de projet partagé (Git, équipe) : utilisez le fichier de votre dossier personnel.</p>
+  </details>
+  <details class="client"><summary><strong>ChatGPT</strong></summary>
+    <p>ChatGPT (version web) se connecte aux serveurs MCP personnalisés par Plugins → « + » → « Add custom MCP server ». Les actions complètes (dont la certification) sont proposées aux formules Business et Enterprise/Edu ; avec Pro, seules les lectures sont permises (aide OpenAI).</p>
+    <p><strong>Limite actuelle : </strong>ChatGPT ne propose que « OAuth » ou « No authentication » et n’a pas de champ pour envoyer une clé d’API. Votre clé d’essai ne peut donc pas être utilisée dans ChatGPT aujourd’hui : la certification n’y est pas disponible.</p>
+    <p>Vous pouvez en revanche y connecter les outils gratuits (présentation de l’offre, vérification d’un rapport) : adresse <code>https://mcp.xvcache.com/mcp</code>, authentification « No authentication ». Pour certifier avec votre clé, utilisez Claude Desktop ou Cursor.</p>
+  </details>
+  <p class="check2"><strong>Vérifier que ça marche :</strong> demandez à votre assistant « Avec XVcache, affiche mon utilisation » : il appelle l’outil <code>get_usage</code> avec votre clé et répond sans erreur.</p>
+  <p class="hint2">Un problème ? Écrivez à <a href="mailto:contact@xvcache.com">contact@xvcache.com</a>.</p>
+  <div class="card wp" data-public="true"><h2>Notre livre blanc est en accès libre</h2><p>Le livre blanc présente le fonctionnement de XVcache, ses usages et ses limites. Il est public, sans formulaire. Ce n'est pas un avis juridique. Il est aussi en accès libre sur le site.</p><p><a class="btn btn-outline" href="/LIVRE-BLANC-XVCACHE.pdf">Lire le livre blanc (PDF)</a></p></div>
   <p><a href="/fr/#pricing">Retour à l&#x27;accueil</a></p>
 </div></main>
 <footer><div class="wrap">
@@ -54,7 +122,7 @@
   
   <p>Sources juridiques: <a href="https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:02014R0910-20241018">eIDAS (EUR-Lex)</a> · <a href="https://eur-lex.europa.eu/eli/reg/2024/1183/oj">Reg. (EU) 2024/1183</a> · <a href="https://eidas.ec.europa.eu/efda/trust-services/browse/eidas/tls">Listes de confiance (Commission européenne)</a> · <a href="https://cyber.gouv.fr/reglementation/reglementation-identite-confiance-numerique/securite-echanges-voie-electronique/reglement-eidas/services-de-confiance/">ANSSI</a> · <a href="https://www.inpi.fr/realiser-demarches/propriete-intellectuelle/deposer-une-e-soleau-ou-un-entiercement">INPI e-Soleau</a> · <a href="https://www.rfc-editor.org/rfc/rfc3161">RFC 3161</a></p>
   <p>Le statut du service émetteur se vérifie, au moment de l&#x27;émission, sur la liste de confiance française, consultable sur le portail de la Commission européenne.</p>
-  <p><a href="/fr/mentions-legales/">Mentions légales</a> · <a href="/fr/conditions-utilisation/">Conditions (CGU et CGV)</a> · <a href="/fr/confidentialite/">Confidentialité</a></p><p>Page mise à jour le 30 novembre 2026.</p>
+  <p><a href="/fr/mentions-legales/">Mentions légales</a> · <a href="/fr/conditions-utilisation/">Conditions (CGU et CGV)</a> · <a href="/fr/confidentialite/">Confidentialité</a></p><p>Page mise à jour le 5 décembre 2026.</p>
 </div></footer>
 </body>
 </html>

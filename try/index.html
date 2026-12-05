@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>14-day free trial (open) — XVcache</title>
-  <meta name="description" content="14-day free trial of the Essentiel plan (open), no card required and no automatic renewal, for professionals only, one trial per organisation (conditions: Terms, Article B5 bis). Start the trial from your AI assistant connected to the XVcache hosted server: your API key will be sent to you by email, as a one-time link.">
+  <meta name="description" content="14-day free trial of the Essentiel plan (open), no card required and no automatic renewal, for professionals only, one trial per organisation (conditions: Terms, Article B5 bis). Get your key by email (one-time link), then copy the configuration for your AI client (Claude Desktop, Cursor).">
   <meta name="robots" content="noindex, follow">
   <link rel="canonical" href="https://xvcache.com/try/">
   <link rel="alternate" hreflang="en" href="https://xvcache.com/try/"><link rel="alternate" hreflang="fr" href="https://xvcache.com/fr/tester/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="XVcache">
   <meta property="og:title" content="14-day free trial (open) — XVcache">
-  <meta property="og:description" content="14-day free trial of the Essentiel plan (open), no card required and no automatic renewal, for professionals only, one trial per organisation (conditions: Terms, Article B5 bis). Start the trial from your AI assistant connected to the XVcache hosted server: your API key will be sent to you by email, as a one-time link.">
+  <meta property="og:description" content="14-day free trial of the Essentiel plan (open), no card required and no automatic renewal, for professionals only, one trial per organisation (conditions: Terms, Article B5 bis). Get your key by email (one-time link), then copy the configuration for your AI client (Claude Desktop, Cursor).">
   <meta property="og:url" content="https://xvcache.com/try/">
   <meta property="og:locale" content="en_GB">
   <meta property="og:image" content="https://xvcache.com/assets/brand/banniere-A-actuelle-v2-1280x640.png">
@@ -31,6 +31,7 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
   <link rel="alternate" type="application/json" href="/plans.json" title="plans.json">
+  <script src="/assets/try.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -42,7 +43,74 @@
 <main id="main"><div class="wrap tryform">
   <p class="overline">Coffre horodaté · 14-day free trial (open), no card required · professionals only</p>
   <h1>14-day free trial (open)</h1>
-  <p class="lead">14-day free trial of the Essentiel plan (open), no card required and no automatic renewal, for professionals only, one trial per organisation (conditions: Terms, Article B5 bis). Start the trial from your AI assistant connected to the XVcache hosted server: your API key will be sent to you by email, as a one-time link.</p>
+  <p class="lead">Two steps, about two minutes: get your trial key by email, then copy the ready-made configuration into your AI client. No card, no automatic renewal, one trial per organisation, for professionals only.</p>
+  <h2 class="step"><span class="stepno" aria-hidden="true">1</span> Get your trial key by email</h2>
+  <form id="tryform" novalidate>
+    <div class="field"><label for="tf-email">Your work email address</label><input type="email" id="tf-email" name="email" autocomplete="email" inputmode="email" maxlength="254" required aria-describedby="tf-email-err"><p class="err" id="tf-email-err" hidden></p></div>
+    <div class="hp" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+    <div class="field check"><input type="checkbox" id="tf-consent" name="consent" aria-describedby="tf-consent-err"><label for="tf-consent">I want to start the 14-day free trial of XVcache Coffre horodaté (Essentiel plan), reserved for professionals. No card is required and the trial ends by itself after 14 days, with no charge at all. One trial per organisation. Before my key is shown, I will confirm that I am acting for my business and accept the terms (<a href="/terms/#terms-of-sale">Terms of Sale, Article B5 bis</a>).</label><p class="err" id="tf-consent-err" hidden></p></div>
+    <p class="gdpr">Your email address is used to send you the link to your key and to run the trial. Full details: <a href="/privacy/">privacy policy</a>.</p>
+    <p><button type="submit" class="btn btn-primary" id="tf-submit">Send me my trial key</button></p>
+    <p class="fstatus" id="tf-status" role="status" aria-live="polite"></p>
+    <noscript><p class="nc">This form needs JavaScript. Without JavaScript, write to contact@xvcache.com to receive your key.</p></noscript>
+  </form>
+  <p class="hint2">The key is never shown on this page nor sent in clear in the email: you receive a one-time link. When you open it, you confirm that you act for your business and accept the terms, then the key is shown once: save it in a password manager.</p>
+  <h2 class="step" id="config"><span class="stepno" aria-hidden="true">2</span> Paste the configuration into your AI client</h2>
+  <p>XVcache server address (the same for every client):</p>
+  <p class="url"><code id="mcp-url">https://mcp.xvcache.com/mcp</code> <button type="button" class="btn btn-outline copy" data-copy="mcp-url" data-done="Copied ✓">Copy</button></p>
+  <p>Wherever you see <code>PASTE_YOUR_KEY_HERE</code>, replace it with your key and keep the word <code>Bearer</code> followed by a space. The server expects the key in the <code>Authorization: Bearer &lt;key&gt;</code> header (the <code>X-API-Key</code> header is also accepted). <strong>Never paste the key into a conversation with the assistant.</strong></p>
+  <details class="client" open><summary><strong>Claude Desktop</strong></summary>
+    <h3>Option A · custom connector (nothing to install)</h3>
+    <ol>
+      <li>In Claude, open Settings, then Connectors, click Add, then Add custom connector.</li>
+      <li>Paste the address <code>https://mcp.xvcache.com/mcp</code> (Copy button above).</li>
+      <li>Sign-in method: choose “API key”, paste your key and, under “Send as”, choose “Authorization: Bearer” (Claude adds “Bearer” for you).</li>
+      <li>If the dialog does not offer “API key”: choose “No sign-in” and, under “Request headers”, add the header <code>authorization</code> with the value <code>Bearer PASTE_YOUR_KEY_HERE</code> (the word Bearer, a space, then the key). If you do not see “Request headers” either, use option B.</li>
+      <li>Click Add. On Team and Enterprise plans, an organisation Owner adds the connector.</li>
+    </ol>
+    <h3>Option B · configuration file (Node.js required)</h3>
+    <p>Open Settings → Developer → Edit Config. The file is <code>claude_desktop_config.json</code> (macOS: <code>~/Library/Application Support/Claude/</code>, Windows: <code>%APPDATA%\Claude\</code>). If the file already has servers, add only the <code>xvcache</code> block inside “mcpServers”. Save, then quit Claude Desktop completely and restart it. The <code>mcp-remote</code> bridge is a free third-party tool that connects local clients to remote servers; it downloads on first launch.</p>
+    <div class="cfg"><p class="cfg-label" id="cfg-claude-l">claude_desktop_config.json</p><pre tabindex="0" aria-labelledby="cfg-claude-l"><code id="cfg-claude">{
+  &quot;mcpServers&quot;: {
+    &quot;xvcache&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;mcp-remote@0.17.4&quot;,
+        &quot;https://mcp.xvcache.com/mcp&quot;,
+        &quot;--header&quot;,
+        &quot;Authorization:${XVCACHE_AUTH}&quot;
+      ],
+      &quot;env&quot;: {
+        &quot;XVCACHE_AUTH&quot;: &quot;Bearer PASTE_YOUR_KEY_HERE&quot;
+      }
+    }
+  }
+}</code></pre><p><button type="button" class="btn btn-outline copy" data-copy="cfg-claude" data-done="Copied ✓">Copy</button></p></div>
+  </details>
+  <details class="client"><summary><strong>Cursor</strong></summary>
+    <ol><li>Open (or create) the file <code>~/.cursor/mcp.json</code> in your home folder (valid for all your projects).</li>
+      <li>Paste this block (or add only <code>xvcache</code> inside “mcpServers” if there are other servers already).</li>
+      <li>Restart Cursor, then check that “xvcache” is enabled in the MCP settings.</li></ol>
+    <div class="cfg"><p class="cfg-label" id="cfg-cursor-l">mcp.json</p><pre tabindex="0" aria-labelledby="cfg-cursor-l"><code id="cfg-cursor">{
+  &quot;mcpServers&quot;: {
+    &quot;xvcache&quot;: {
+      &quot;url&quot;: &quot;https://mcp.xvcache.com/mcp&quot;,
+      &quot;headers&quot;: {
+        &quot;Authorization&quot;: &quot;Bearer PASTE_YOUR_KEY_HERE&quot;
+      }
+    }
+  }
+}</code></pre><p><button type="button" class="btn btn-outline copy" data-copy="cfg-cursor" data-done="Copied ✓">Copy</button></p></div>
+    <p class="warn">Do not put the key in a <code>.cursor/mcp.json</code> project file that is shared (Git, team): use the file in your home folder.</p>
+  </details>
+  <details class="client"><summary><strong>ChatGPT</strong></summary>
+    <p>ChatGPT (web) connects to custom MCP servers from Plugins → “+” → “Add custom MCP server”. Full actions (including certifying) are offered on Business and Enterprise/Edu plans; on Pro, only read access is allowed (OpenAI Help Center).</p>
+    <p><strong>Current limit: </strong>ChatGPT only offers “OAuth” or “No authentication” and has no field to send an API key. Your trial key therefore cannot be used in ChatGPT today: certifying is not available there.</p>
+    <p>You can still connect the free tools there (offer information, verification of a report): address <code>https://mcp.xvcache.com/mcp</code>, authentication “No authentication”. To certify with your key, use Claude Desktop or Cursor.</p>
+  </details>
+  <p class="check2"><strong>Check that it works:</strong> ask your assistant “With XVcache, show my usage”: it calls the <code>get_usage</code> tool with your key and answers without an error.</p>
+  <p class="hint2">A problem? Write to <a href="mailto:contact@xvcache.com">contact@xvcache.com</a>.</p>
   <div class="card wp" data-public="true"><h2>Our white paper is freely available</h2><p>The white paper explains how XVcache works, its uses and its limits. It is public, with no form. It is not legal advice. It is also freely available on the site.</p><p><a class="btn btn-outline" href="/LIVRE-BLANC-XVCACHE.pdf">Read the white paper (PDF)</a></p></div>
   <p><a href="/#pricing">Back to home</a></p>
 </div></main>
@@ -54,7 +122,7 @@
   
   <p>Legal sources: <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02014R0910-20241018">eIDAS (EUR-Lex)</a> · <a href="https://eur-lex.europa.eu/eli/reg/2024/1183/oj">Reg. (EU) 2024/1183</a> · <a href="https://eidas.ec.europa.eu/efda/trust-services/browse/eidas/tls">Trusted List Browser (European Commission)</a> · <a href="https://cyber.gouv.fr/reglementation/reglementation-identite-confiance-numerique/securite-echanges-voie-electronique/reglement-eidas/services-de-confiance/">ANSSI</a> · <a href="https://www.inpi.fr/realiser-demarches/propriete-intellectuelle/deposer-une-e-soleau-ou-un-entiercement">INPI e-Soleau</a> · <a href="https://www.rfc-editor.org/rfc/rfc3161">RFC 3161</a></p>
   <p>The issuing service&#x27;s status is checked, at the time of issuance, on the French trusted list, available on the European Commission&#x27;s portal.</p>
-  <p><a href="/legal/">Legal notice</a> · <a href="/terms/">Terms</a> · <a href="/privacy/">Privacy</a></p><p>Page updated 30 November 2026.</p>
+  <p><a href="/legal/">Legal notice</a> · <a href="/terms/">Terms</a> · <a href="/privacy/">Privacy</a></p><p>Page updated 5 December 2026.</p>
 </div></footer>
 </body>
 </html>
