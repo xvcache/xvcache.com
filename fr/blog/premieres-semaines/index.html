@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Journal de nos premières semaines : qui vient frapper à la porte d&#x27;un serveur MCP neuf ? — XVcache</title>
+  <meta name="description" content="XVcache est un serveur MCP public. Ce texte n&#x27;est pas une étude de cas, ni une preuve d&#x27;adoption. C&#x27;est un journal de bord : ce que nos relevés ont montré du 22 novembre au 4 décembre 2026, heure de Paris.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://xvcache.com/fr/blog/premieres-semaines/">
+  <link rel="alternate" hreflang="fr" href="https://xvcache.com/fr/blog/premieres-semaines/"><link rel="alternate" hreflang="en" href="https://xvcache.com/blog/first-weeks/"><link rel="alternate" hreflang="x-default" href="https://xvcache.com/blog/first-weeks/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="XVcache">
+  <meta property="og:title" content="Journal de nos premières semaines : qui vient frapper à la porte d&#x27;un serveur MCP neuf ? — XVcache">
+  <meta property="og:description" content="XVcache est un serveur MCP public. Ce texte n&#x27;est pas une étude de cas, ni une preuve d&#x27;adoption. C&#x27;est un journal de bord : ce que nos relevés ont montré du 22 novembre au 4 décembre 2026, heure de Paris.">
+  <meta property="og:url" content="https://xvcache.com/fr/blog/premieres-semaines/">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:image" content="https://xvcache.com/assets/brand/banniere-A-actuelle-v2-1280x640.png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta property="og:image:alt" content="XVcache : l&#x27;abonnement prévu XVcache Coffre horodaté repose sur des horodatages électroniques qualifiés au sens du règlement eIDAS (art. 41 et 42), émis par un prestataire de services de confiance qualifié inscrit sur la liste de confiance française. XVcache n&#x27;est pas un prestataire de services de confiance qualifié et n&#x27;émet pas l&#x27;horodatage. Version locale : un service public d&#x27;horodatage gratuit, non qualifié. Contrôles V/X et rapport PDF.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://xvcache.com/assets/brand/banniere-A-actuelle-v2-1280x640.png">
+  <meta name="twitter:image:alt" content="XVcache : l&#x27;abonnement prévu XVcache Coffre horodaté repose sur des horodatages électroniques qualifiés au sens du règlement eIDAS (art. 41 et 42), émis par un prestataire de services de confiance qualifié inscrit sur la liste de confiance française. XVcache n&#x27;est pas un prestataire de services de confiance qualifié et n&#x27;émet pas l&#x27;horodatage. Version locale : un service public d&#x27;horodatage gratuit, non qualifié. Contrôles V/X et rapport PDF.">
+  <meta name="theme-color" content="#F6F4EF">
+  <link rel="preload" href="/assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/source-serif-pro-600.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/brand/palette.css">
+  <link rel="stylesheet" href="/assets/styles.css">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
+  <link rel="alternate" type="application/json" href="/plans.json" title="plans.json">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="top"><div class="wrap"><div class="bar">
+  <a class="brand" href="/fr/"><img src="/assets/brand/logo-horizontal-light.svg" width="131" height="44" alt="Logo XVcache"></a>
+  <nav class="mainnav" aria-label="Main"></nav>
+  <details class="lang"><summary aria-label="Langue: Français">FR ▾</summary><ul><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/fr/" hreflang="fr" lang="fr" aria-current="page">Français</a></li></ul></details>
+</div></div></header>
+<main id="main"><div class="wrap blog">
+  <p class="small langswitch"><a href="/blog/first-weeks/" hreflang="en" lang="en">English version</a></p>
+<h1>Journal de nos premières semaines : qui vient frapper à la porte d&#x27;un serveur MCP neuf ?</h1>
+<div class="blog-body">
+<p>XVcache est un serveur <a href="https://modelcontextprotocol.io/">MCP</a> public. Il sert à prouver qu&#x27;un document existait à une date donnée, et qu&#x27;il n&#x27;a pas été modifié depuis, sans que le document quitte la machine de l&#x27;utilisateur.</p>
+<p>Ce texte n&#x27;est pas une étude de cas, ni une preuve d&#x27;adoption. C&#x27;est un journal de bord : ce que nos relevés ont montré du 22 novembre au 4 décembre 2026, heure de Paris, un peu moins de deux semaines après la mise en ligne de <a href="https://mcp.xvcache.com">mcp.xvcache.com</a>. Le dernier relevé complet s&#x27;arrête le 4 décembre à 8h10.</p>
+<h2>Ce n&#x27;est pas (encore) du trafic humain</h2>
+<p>Dès le premier jour, ce n&#x27;est généralement pas une personne en train d&#x27;essayer le produit. Ce sont des automates : des clients qui parlent déjà le protocole, des laboratoires, des annuaires, des robots de recherche, et des sondes sur des chemins qui n&#x27;existent pas.</p>
+<p>Pendant toute cette période, la page de statistiques détaillée du serveur, <code>/stats</code>, n&#x27;existait pas : elle répondait 404. Nous voyons donc des sessions MCP abouties — des <code>POST</code> vers <code>/mcp</code> en 200 ou 202 — mais pas les outils appelés, ni le résultat. Des agents viennent. Nous ne pouvons pas encore dire s&#x27;ils s&#x27;en servent vraiment. Nous n&#x27;avons, sur cette période, aucun client payant externe.</p>
+<h2>Un client automatique, à l&#x27;horloge</h2>
+<p>À partir du 23 novembre, un client automatisé, depuis les États-Unis, est revenu presque sans interruption, à environ quatre requêtes par heure, jour et nuit, avec quelques pauses d&#x27;une heure. Dans une fenêtre typique de vingt-quatre heures, cela représentait par exemple 62 <code>POST /mcp</code> aboutis (23–24 novembre), 69 (24–25 novembre) ou 65 (25–26 novembre). Le 3 décembre, le même rythme était encore là : 59 <code>POST</code> aboutis, avec quatre pauses d&#x27;une heure.</p>
+<p>C&#x27;est une indication de disponibilité, pas d&#x27;usage. Sans <code>/stats</code>, ce client peut tout aussi bien être un moniteur qu&#x27;un agent qui date de vrais documents. Les deux se ressemblent dans les journaux HTTP.</p>
+<h2>Un laboratoire, tous les soirs à la même heure</h2>
+<p>Dès le 23 novembre, un laboratoire universitaire de recherche en sécurité, en Asie, a ouvert une vraie session MCP. Le 3 décembre, c&#x27;était son onzième jour d&#x27;affilée, toujours entre 17 h et 19 h, heure de Paris, typiquement six <code>POST /mcp</code> aboutis.</p>
+<p>Nous ne savons pas ce qu&#x27;il teste — un usage du produit, ou un audit de serveurs MCP en général — et nous n&#x27;en faisons pas une étude de cas.</p>
+<h2>Les indexeurs se présentent</h2>
+<p>Un serveur MCP neuf est vite découvert, à condition d&#x27;être public.</p>
+<p><a href="https://glama.ai/">Glama</a>, un répertoire public de serveurs MCP, est venu régulièrement lire <code>/.well-known/glama.json</code>. Cette adresse répondait 404 : le fichier de découverte n&#x27;était pas encore en place. Les annuaires frappent très tôt, et ils cherchent des chemins précis.</p>
+<p>D&#x27;autres robots se sont identifiés sous leur nom public. <a href="https://openai.com/searchbot">OAI-SearchBot</a>, documenté par OpenAI, a interrogé plusieurs fois <code>/robots.txt</code>. <a href="https://reflection.ai/bot">Reflectionbot</a>, documenté par Reflection AI, est également passé. Nous avons aussi vu d&#x27;autres crawlers se présenter sous leur nom, et, à partir du 2 décembre, un indexeur d&#x27;agents depuis l&#x27;Allemagne a ouvert des sessions MCP abouties. Nous ne le citons pas nommément : son identifiant n&#x27;est pas aussi clairement documenté que les précédents.</p>
+<h2>Les mauvaises portes, toutes refusées</h2>
+<p>Un serveur public reçoit aussi ce qu&#x27;on n&#x27;a pas invité : des requêtes vers <code>/.env</code>, des chemins d&#x27;audit, des variantes <code>/mcp/mcp</code> ou <code>/mcp/sse</code>. Dans nos relevés, ces sondes sont revenues en 404 ou en 405, comme les méthodes incorrectes sur <code>/mcp</code> (un <code>GET</code> au lieu d&#x27;un <code>POST</code>). Ce n&#x27;est pas un argument de vente : c&#x27;est le bruit de fond d&#x27;un service exposé.</p>
+<h2>Le parcours de paiement a tenu</h2>
+<p>Le 3 décembre au soir, nous avons testé le parcours d&#x27;achat de bout en bout, avec un vrai paiement, puis un remboursement intégral et l&#x27;annulation de l&#x27;abonnement de test, le soir même. Ce n&#x27;était pas un client externe. Cela dit seulement que le chemin technique a tenu jusqu&#x27;au bout.</p>
+<h2>Quelques chiffres, tels quels</h2>
+<p>Horaires en heure de Paris. Aucun total n&#x27;a été recalculé au-delà des relevés.</p>
+<div class="tablewrap"><table><thead><tr><th>Indicateur</th><th>Chiffre</th><th>Période</th></tr></thead><tbody><tr><td>Client automatique, États-Unis</td><td>Environ 4 requêtes/heure ; ex. 62, 69 puis 65 <code>POST /mcp</code> aboutis par fenêtre de 24 h</td><td>À partir du 23 novembre ; encore présent le 3 décembre (59 <code>POST</code> aboutis)</td></tr><tr><td>Laboratoire universitaire de recherche en sécurité, Asie</td><td>11e jour d&#x27;affilée le 3 décembre ; typiquement 6 <code>POST /mcp</code> aboutis, 17 h–19 h</td><td>23 novembre – 3 décembre</td></tr><tr><td>npm, paquet <code>xvcache-mcp</code></td><td>478 téléchargements le 22 novembre, 462 le 23, puis un rythme plus bas (9 le 2 décembre)</td><td>API npm, souvent 24 à 48 h de retard</td></tr><tr><td>GitHub, dépôt public</td><td>419 clones (136 uniques) et 6 vues (2 visiteurs uniques) sur 14 jours ; 1 étoile (la nôtre) ; 0 fork, 0 issue</td><td>Fenêtre au 4 décembre, 8h10</td></tr><tr><td>Paiement</td><td>Parcours testé de bout en bout, puis remboursé ; aucun client payant externe</td><td>3 décembre</td></tr><tr><td><code>/stats</code></td><td>404 pendant toute la période</td><td>22 novembre – 4 décembre</td></tr></tbody></table></div>
+<p>Les téléchargements npm des 22 et 23 novembre (jour de publication et lendemain) viennent très probablement, pour une grande part, de miroirs et de robots. Le rythme retombe ensuite. Les clones GitHub se lisent de même : beaucoup de copies automatiques, très peu de vues humaines.</p>
+<p>Le site <a href="https://xvcache.com">xvcache.com</a> n&#x27;apparaît presque pas dans les journaux HTTP de cette période. Nous n&#x27;en tirons aucune conclusion sur les visites du site.</p>
+<h2>Ce que nous en retenons</h2>
+<p>Si vous ouvrez un serveur MCP public, attendez-vous dès les premières heures à un fond de clients automatiques, à des laboratoires et des indexeurs qui parlent déjà le protocole, à des annuaires qui cherchent leurs fichiers <code>.well-known</code>, et à des sondes sur des chemins inexistants. Prévoyez les fichiers de découverte. Prévoyez aussi une façon de distinguer, de manière anonyme, une session qui répond d&#x27;une session qui utilise vraiment un outil. Sans cela, vous pourrez dire « des agents viennent », mais pas « des agents s&#x27;en servent ».</p>
+<p>XVcache sert à dater un document et à vérifier plus tard qu&#x27;il est resté intact, sans qu&#x27;il quitte votre machine. Pour l&#x27;essayer : <a href="https://xvcache.com/try/">xvcache.com/try</a> (en français : <a href="https://xvcache.com/fr/tester/">xvcache.com/fr/tester</a>).</p>
+</div>
+  <p><a href="/fr/">XVcache</a></p>
+</div></main>
+<footer><div class="wrap">
+  <img class="flogo" src="/assets/brand/logo-horizontal-dark.svg" width="119" height="40" alt="XVcache">
+  <p>J&#x27;ai caché, j&#x27;ai daté.</p>
+  
+  <p>XVcache : demande de marque n° 5323492 déposée à l&#x27;INPI (statut : déposée). Logiciel sous licence Apache 2.0.</p>
+  
+  <p>Sources juridiques: <a href="https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:02014R0910-20241018">eIDAS (EUR-Lex)</a> · <a href="https://eur-lex.europa.eu/eli/reg/2024/1183/oj">Reg. (EU) 2024/1183</a> · <a href="https://eidas.ec.europa.eu/efda/trust-services/browse/eidas/tls">Listes de confiance (Commission européenne)</a> · <a href="https://cyber.gouv.fr/reglementation/reglementation-identite-confiance-numerique/securite-echanges-voie-electronique/reglement-eidas/services-de-confiance/">ANSSI</a> · <a href="https://www.inpi.fr/realiser-demarches/propriete-intellectuelle/deposer-une-e-soleau-ou-un-entiercement">INPI e-Soleau</a> · <a href="https://www.rfc-editor.org/rfc/rfc3161">RFC 3161</a></p>
+  <p>Le statut du service émetteur se vérifie, au moment de l&#x27;émission, sur la liste de confiance française, consultable sur le portail de la Commission européenne.</p>
+  <p><a href="/fr/mentions-legales/">Mentions légales</a> · <a href="/fr/conditions-utilisation/">Conditions (CGU et CGV)</a> · <a href="/fr/confidentialite/">Confidentialité</a></p><p>Page mise à jour le 6 décembre 2026.</p>
+</div></footer>
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "7c64b6f224114c27b546094201be3c58"}'></script>
+</body>
+</html>
