@@ -52,5 +52,19 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://xvcache.com/fr/blog/premieres-semaines/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://xvcache.com/blog/first-weeks/"/>
   </url>
+  <url>
+    <loc>https://xvcache.com/try/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xvcache.com/try/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://xvcache.com/fr/tester/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xvcache.com/try/"/>
+  </url>
+  <url>
+    <loc>https://xvcache.com/fr/tester/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xvcache.com/try/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://xvcache.com/fr/tester/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xvcache.com/try/"/>
+  </url>
 </urlset>
 
